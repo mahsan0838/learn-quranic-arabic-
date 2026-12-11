@@ -4,8 +4,12 @@ import '@fontsource-variable/manrope';
 import '@fontsource/cormorant-garamond/latin-500.css';
 import '@fontsource/cormorant-garamond/latin-500-italic.css';
 import '@fontsource/cormorant-garamond/latin-600.css';
-import '@fontsource/amiri/arabic-400.css';
-import '@fontsource/amiri/arabic-700.css';
+// Full per-weight files, not the arabic-only ones: arabic-*.css declares no
+// unicode-range, so brackets, '+' and '.' were drawn from the Arabic subset,
+// whose bracket glyphs don't mirror in RTL text (`أُنْثَى (إِنَاث)` showed with
+// the opening bracket reversed). 400.css/700.css give each subset its range.
+import '@fontsource/amiri/400.css';
+import '@fontsource/amiri/700.css';
 import '@fontsource/reem-kufi/arabic-500.css';
 import '@fontsource/reem-kufi/arabic-600.css';
 import './styles/tokens.css';

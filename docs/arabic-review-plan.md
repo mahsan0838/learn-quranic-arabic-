@@ -1,0 +1,71 @@
+# Arabic text review plan
+
+Goal: every Arabic string in the app matches the PDF (`source/80_percent.pdf`) and displays correctly, and every English meaning is checked for anomalies.
+
+## Findings that started this (2026-12-11)
+
+- The broken words in the screenshots (`أُنْثَى (إِنَاث)`, `مِمَّنْ (مِن+مَنْ)`, `بَيْت (بُيُوت)`, `كَثِير (كَثِيرَة)`) are stored correctly in `vocab.json` (checked codepoint by codepoint). They break when displayed: brackets, `+`, `،`, `...` around Arabic come out jumbled or reversed.
+- Affected entries: 75 with brackets (plural or variant), 27 listing several words with `،`, 12 suffixes (`...هُ`), 8 with `+`.
+- Underlying cause: the `arabic` field is one string holding "word (plural)" or "word (part+part)", and it is shown as the headword.
+- The rest of the Arabic (570 headwords plus 206 verbs × 5 forms) was typed from page images by a model and proofread by the same model. No human pass yet. One row is marked `check` (`حَسِبَ`).
+- 27 English meanings are shared by more than one word ("not" ×4, "your" ×4, "their" ×4, "that" ×5, "when" ×3), so some meaning→Arabic quiz questions have two right answers. 30 Arabic words repeat with different meanings (as in the book).
+
+## Phases (in priority order)
+
+### Phase 1: Fix the display
+1. Reproduce on Chrome, Edge, Android and iOS Safari with the four screenshot words plus one `،`, `...` and `+` entry.
+2. Find the exact cause (font coverage of brackets in the bundled Amiri subset, bidi of mixed runs).
+3. Fix it once so it holds on every screen: Practice, Study, Library, Today, Verbs, WordForms.
+4. Exit: all affected entries render correctly on those browsers.
+
+### Phase 2: Review tools and data structure
+1. Render PDF pages 8-45 at 300 dpi (PyMuPDF) and build a local review page: PDF row next to our transcription, displayed in Amiri.
+2. Split the combined Arabic field: `arabic` (headword only), `plural`, `variants[]`, `breakdown` (e.g. `مِن+مَنْ`), `usage` (e.g. `+فعل`). Update `build_vocab.py`, `types.ts`, screens. The quiz shows the headword large and the plural on a smaller line.
+3. Keep every `id` unchanged (saved progress is keyed by id).
+4. Exit: app looks the same or better, tests pass, no id changed.
+
+### Phase 3: Automatic Arabic checks
+A check script that ranks suspect rows:
+- Encoding: mark order (shadda then vowel), two vowels on one letter, marks on spaces, stray tatweel.
+- Spelling slips: ى/ي, ة/ه, hamza seats, superscript alef consistency.
+- Verb patterns: from the category (نصر ينصر, فتح يفتح, Form IV أَفْعَلَ...) predict present, imperative, participle, verbal noun; flag mismatches (e.g. `وَسِعَ يَوْسَعُ اِيْسَعْ`).
+- Participles off the فَاعِل pattern; Form IV rows off مُفْعِل / إِفْعَال.
+Output: a ranked list that Phase 4 starts with.
+
+### Phase 4: Check every headword and meaning against the PDF
+Page order by impact: 8-13 (Module 1), 14-21 (Module 2), 22-41 (Module 3). For each row compare letters, vowels, plural and English against the page image. Log every change (page, row, old, new, reason). Edit `data/pdf/*.txt` and rebuild; never edit `vocab.json` by hand. Resolve the `check` row and odd printed spellings.
+
+### Phase 5: Verb forms and tables
+All 5 forms of the 206 verbs, and the sample tables on pp. 42-45. Phase 3 flags set the order.
+
+### Phase 6: Second source for disputed cases
+Where the scan is unclear or Phases 3-4 disagree with the PDF, compare with the Quranic Arabic Corpus / Tanzil text (e.g. أُولُو vs أُولُوا). Used to resolve disputes only; the PDF stays the main source (see decision 1).
+
+### Phase 7: Meanings and quiz problems
+1. Look for odd translations: typos, truncated meanings, placeholders ("nothing --- but"), wrong plural/gender tags.
+2. Quiz: never offer a distractor with the same meaning as the answer; show a hint (mg/fg, "for past", "for future") in the question.
+3. Recheck Urdu (`data/supplement/urdu.txt`) wherever English changed; mark for native review.
+
+### Phase 8: Prevent regressions
+Run the Phase 3 checks in CI and tests; add a display test for mixed Arabic entries; update the proofreading log in `docs/data-pipeline.md`; deploy and check the live site.
+
+## Open decisions
+
+1. When the PDF itself has a typo or non-standard form (e.g. `اِيْسَعْ`): recommended to show the correct form, keep the printed one in a note, log both.
+2. Who signs off the rows flagged as uncertain (an Arabic-literate person; a short list, not all entries).
+3. Keep the PDF's pausal forms (`رَبّ`, `بَعْد`): recommended yes.
+
+## Progress log
+
+### Phase 1: done in code (2026-12-11), not yet deployed
+
+- **Cause:** `main.tsx` imported `@fontsource/amiri/arabic-400.css` / `arabic-700.css`. Those declare no `unicode-range`, so the Arabic subset file drew every character, brackets included, and its bracket glyphs don't mirror in RTL text: the opening bracket of `أُنْثَى (إِنَاث)` came out reversed. The data was never wrong.
+- **Fix:** import `@fontsource/amiri/400.css` and `700.css`. They declare the Arabic, Latin and Latin-ext files with their own ranges, so brackets, `+` and `.` come from the Latin file and mirror correctly. Applies to every screen because all Arabic uses the `.arabic` class and the `Amiri` family. Extra download: about 30 KB woff2 per weight.
+- **Verified:** headless Edge (Chromium) render of all 105 entries containing `( ) + . ،` with the built CSS: all correct. Library page checked in the real built app. Build, tests and lint pass.
+- **Not verified here:** Firefox, iOS Safari, Android Chrome (no devices or engines on this machine). The fix is at font level, so it should behave the same in every engine; check on a phone after deploy.
+- **Deploy note:** the PWA uses `registerType: 'autoUpdate'`, so installed copies pick up the new fonts on their next load.
+- Suffix entries (`...هُ`) show the letter in its standalone form, as the PDF does (p. 9), so no change.
+
+### Findings to carry into Phase 4
+
+- p. 9, id 29: PDF prints `...يْ (نِي)` (sukun on ي); transcription has `...ي (نِي)`.
