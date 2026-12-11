@@ -1123,3 +1123,14 @@
   font-size: 16px;
   line-height: 1.6;
 }
+
+.ct-printed {
+  display: block;
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  color: var(--text-faint);
+}
+.ct-printed .arabic {
+  font-size: 15px;
+  line-height: 1.6;
+}

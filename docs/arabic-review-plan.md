@@ -119,4 +119,19 @@ Every row on pp. 8-41 (570 entries, 206 verbs × 5 forms, frequencies, notes, En
 
 Meaning notes for Phase 7 (as printed, not changed): `هُمْ` = "them" (p. 9; "they"), `أَوْلَى` = "nearer, closer; woe" (p. 15), `عَفَا` = "abound" (p. 41).
 
-Not yet covered: the verb tables on pp. 42-45 (`conjugation.json`) - Phase 5.
+### Phase 5: done (2026-12-11)
+
+**Verb forms (206 verbs × 5):** covered in Phase 4, which compared every form on pp. 22-41 against the page; the 9 booklet misprints there now show the standard form (decision 1).
+
+**Verb tables, pp. 42-45 (`conjugation.json`, 97 Arabic strings):** every cell compared at 330 dpi. Masculine tables (pp. 42-43) match. Two misprints in the booklet's feminine tables, corrected to the standard form with the printed one kept in `printed` and shown small in the table ("booklet: …"):
+
+| Where | Booklet prints | Standard (now shown) |
+| --- | --- | --- |
+| p. 44, أَنْتِ past | `فَعَلْتَ` (masculine ending) | `فَعَلْتِ` (our data already had it) |
+| p. 45, feminine passive participle, dual / plural | `مَفْعُولَانِ، مَفْعُولَيْنِ` / `مَفْعُولُونَ، مَفْعُولِينَ` (masculine forms repeated) | `مَفْعُولَتَانِ، مَفْعُولَتَيْنِ` / `مَفْعُولَات` (our data had copied the misprint) |
+
+The known English misprint ("You do/will do." for هُمَا, both genders) stays corrected as before. The suffix column prints the vowel before ـهُ / ـهُمْ / ـهُمَا as variable (damma above, kasra below a tatweel); the app's single `ـهُ` etc. is a simplification, not changed.
+
+**Checks extended:** `check_arabic.py` now walks every Arabic string in the tables (it missed the passive, participle and verbal-noun blocks before): 97 strings, 0 errors. New tests in `web/tests/conjugation.test.js`: the app copy equals `data/pdf/conjugation.json`; feminine participles aren't the masculine ones (fails on the old data); no past form is shared by two pronouns in one table.
+
+Not verified on screen: the feminine table view (headless Edge freezes the table's switch animation). Same rendering pattern as the word-detail "booklet:" line, which was checked.

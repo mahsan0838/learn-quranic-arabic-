@@ -274,16 +274,24 @@ def main():
     for src, fl in cross_checks(entries).items():
         flags[src] += fl
 
+    # Every Arabic string in the verb tables, however deeply nested (rows, passive,
+    # participles, verbal noun, printed forms).
+    def walk(node, path):
+        if isinstance(node, dict):
+            for k, v in node.items():
+                yield from walk(v, f"{path}/{k}")
+        elif isinstance(node, list):
+            for i, v in enumerate(node):
+                yield from walk(v, f"{path}/{i}")
+        elif isinstance(node, str) and any(c in LETTERS for c in node):
+            yield path, node
+
     conj = json.load(open(CONJ, encoding="utf-8"))
     for gender in ("masculine", "feminine"):
-        for voice, rows in conj[gender].items():
-            if not isinstance(rows, list):
-                continue
-            for i, r in enumerate(rows):
-                for k, v in r.items():
-                    if isinstance(v, str) and any(c in LETTERS for c in v):
-                        for fl in check_string(v, suffix=k == "suffix"):
-                            flags[f"conjugation.json:{gender}/{voice}/{i}/{k}"].append(fl)
+        for path, text in walk(conj[gender], gender):
+            STATS["table-strings"] += 1
+            for fl in check_string(text, suffix=path.endswith("/suffix")):
+                flags[f"conjugation.json:{path}"].append(fl)
 
     report = {src: sorted(set(fl), key=lambda f: (LEVELS[f[0]], f[1])) for src, fl in flags.items() if fl}
     by_src = {e["src"]: e for e in entries}
@@ -311,6 +319,7 @@ def main():
     print()
     print(f"verbs checked against a full pattern template: {STATS['pattern-checked']} of {verbs} "
           "(the rest have a weak letter, hamza or doubled root and get lighter checks)")
+    print(f"verb-table strings checked: {STATS['table-strings']}")
     print(f"strings with shadda typed before its vowel (renders the same, not flagged): {non_nfc}")
     print(f"{counts['error']} rows with errors, {counts['warn']} with warnings, {counts['info']} with notes -> {OUT}")
     if args.strict and counts["error"]:

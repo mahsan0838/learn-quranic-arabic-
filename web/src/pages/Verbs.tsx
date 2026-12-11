@@ -18,14 +18,38 @@ export const requestVerbTab = (tab: Tab) => {
 
 type Row = { en: string; ar: string; number: string };
 type Block = {
-  active: { pronoun: string; past: string; pastEn: string; present: string; presentEn: string; suffix: string }[];
+  active: {
+    pronoun: string;
+    past: string;
+    pastEn: string;
+    present: string;
+    presentEn: string;
+    suffix: string;
+    printed?: Partial<Record<'past' | 'present', string>>;
+  }[];
   imperative: Row[];
   negativeImperative: Row[];
   passive: { past: string; pastEn: string; present: string; presentEn: string };
   participles: { active: Participle; passive: Participle };
   verbalNoun: { ar: string; en: string };
 };
-type Participle = { singular: string; dual: string; plural: string; en: string };
+type Participle = {
+  singular: string;
+  dual: string;
+  plural: string;
+  en: string;
+  printed?: Partial<Record<'singular' | 'dual' | 'plural', string>>;
+};
+
+// The booklet prints this cell differently (a misprint); the standard form is shown above it.
+function Printed({ text }: { text?: string }) {
+  if (!text) return null;
+  return (
+    <span className="ct-printed" title="The booklet prints this form differently; the standard form is shown above.">
+      booklet: <bdi className="arabic" lang="ar" dir="rtl">{text}</bdi>
+    </span>
+  );
+}
 const table = data as unknown as Record<Gender, Block> & { _source: string };
 
 export function Verbs() {
@@ -109,12 +133,14 @@ function Tables({ gender }: { gender: Gender }) {
                   {r.past}
                 </span>
                 <span className="ct-en">{r.pastEn}</span>
+                <Printed text={r.printed?.past} />
               </span>
               <span className="ct-cell">
                 <span className="arabic ct-ar" lang="ar">
                   {r.present}
                 </span>
                 <span className="ct-en">{r.presentEn}</span>
+                <Printed text={r.printed?.present} />
               </span>
             </div>
           ))}
@@ -187,11 +213,13 @@ function Tables({ gender }: { gender: Gender }) {
                 <span className="arabic ct-ar" lang="ar">
                   {g.participles.active[n]}
                 </span>
+                <Printed text={g.participles.active.printed?.[n]} />
               </span>
               <span className="ct-cell">
                 <span className="arabic ct-ar" lang="ar">
                   {g.participles.passive[n]}
                 </span>
+                <Printed text={g.participles.passive.printed?.[n]} />
               </span>
             </div>
           ))}
