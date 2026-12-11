@@ -8,6 +8,7 @@ import { Seg } from '../components/Seg';
 import { Sheet } from '../components/Sheet';
 import { Icon } from '../components/Icon';
 import { WordForms } from '../components/WordForms';
+import { Aside } from '../components/Aside';
 
 // Strip vowel marks, tatweel and letter variants so "قال" finds "قَالَ".
 const plain = (s: string) =>
@@ -33,7 +34,7 @@ export function Library() {
     return pool.flatMap((m) => {
       const bySection = new Map<string, Word[]>();
       for (const w of m.words) {
-        if (q && !(plain(w.arabic).includes(q) || w.english.toLowerCase().includes(q) || (w.urdu ?? '').includes(q))) continue;
+        if (q && !(plain(w.arabic).includes(q) || plain(w.aside?.text ?? '').includes(q) || w.english.toLowerCase().includes(q) || (w.urdu ?? '').includes(q))) continue;
         const key = sectionOf(w);
         bySection.set(key, [...(bySection.get(key) ?? []), w]);
       }
@@ -104,6 +105,7 @@ export function Library() {
                 <span className="arabic tile-ar" lang="ar">
                   {w.arabic}
                 </span>
+                <Aside aside={w.aside} className="tile-aside" />
                 <span className="tile-en">{meaningOf(w, language)}</span>
                 {isKnown(srs[w.id]) && (
                   <span className="tile-check" aria-label="Known">
@@ -136,6 +138,7 @@ function WordDetail({ word }: { word: Word }) {
       <p className="arabic detail-ar" lang="ar">
         {word.arabic}
       </p>
+      <Aside aside={word.aside} className="detail-aside" />
       <h3 className="display detail-meaning">{word.english}</h3>
       {HAS_URDU && word.urdu && language === 'urdu' && (
         <p className="urdu" lang="ur" dir="rtl">

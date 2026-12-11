@@ -7,6 +7,7 @@ import { getState, reviewWord, useStore } from '../lib/store';
 import { CountUp } from '../components/Ring';
 import { Icon } from '../components/Icon';
 import { WordForms } from '../components/WordForms';
+import { Aside } from '../components/Aside';
 
 const GRADES: { grade: Grade; label: string; hint: string; key: string }[] = [
   { grade: 'again', label: 'Again', hint: 'see it soon', key: '1' },
@@ -149,12 +150,14 @@ export function Study() {
                 <span className="arabic face-ar" lang="ar">
                   {current.arabic}
                 </span>
+                <Aside aside={current.aside} className="face-aside" />
                 <span className="face-hint">Tap or press Space to reveal</span>
               </div>
               <div className="face face--back">
                 <span className="arabic face-ar face-ar--sm" lang="ar">
                   {current.arabic}
                 </span>
+                <Aside aside={current.aside} className="face-aside" />
                 <span className="face-meaning display">{meaningOf(current, language)}</span>
                 {noteOf(current) && <span className="face-note">{noteOf(current)}</span>}
                 {current.frequency != null && (

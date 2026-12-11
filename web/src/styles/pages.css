@@ -1069,3 +1069,42 @@
   font-family: var(--font-ui);
   font-weight: 600;
 }
+
+/* The booklet's bracketed form (plural, feminine, variant...), shown under a word. */
+.aside {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 8px;
+  color: var(--text-dim);
+  line-height: 1.2;
+}
+.aside-k {
+  font-family: var(--font-ui);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  opacity: 0.85;
+}
+.aside-ar {
+  font-size: 1.5em;
+  line-height: 1.5;
+}
+.tile-aside {
+  font-size: 13px;
+  margin: -6px 0 4px;
+}
+.detail-aside {
+  font-size: 18px;
+  margin-top: -10px;
+}
+.face-aside {
+  font-size: 17px;
+  margin-top: -10px;
+}
+.prompt-aside {
+  font-size: 18px;
+  margin-top: -14px;
+}

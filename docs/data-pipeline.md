@@ -10,6 +10,14 @@ source/80_percent.pdf
 data/pdf/conjugation.json     sample verb tables from pp. 42-45 (copied to web/src/data/)
 ```
 
+## Bracketed forms
+
+The PDF prints a second form in brackets after many words: `أُنْثَى (إِنَاث)`. The `.txt` files keep it exactly as printed; `build_vocab.py` splits a trailing bracket into `aside: {kind, text}` (`plural`, `dual`, `feminine`, `variant`, `breakdown`, `usage`) so the app shows the word large and the bracketed form small. The kind comes from the note column (`pl`, `dl`, `fg`), from the bracket itself (`+فعل`, `أَمْر` = usage; `+` = breakdown), or from `ASIDE_KIND_BY_WORD` for brackets printed without a tag. The build stops on a bracket it can't classify. A note that only describes the bracket (`pl`, `dl`, `fg`) is not shown as a tag on the word.
+
+## Proofreading page
+
+`python scripts/make_review.py` renders the PDF pages to `source/pages/` (300 dpi) and writes `source/review.html`: each PDF page next to the rows transcribed from it, with `file.txt:line` for every row. Local only (git-ignored, like the PDF). Needs PyMuPDF and `web/node_modules`.
+
 ## Edit a word
 
 1. Fix the row in `data/pdf/*.txt` (`arabic | english | note | frequency | category`; verb rows use `past ; present ; imperative ; participle ; verbal noun`).

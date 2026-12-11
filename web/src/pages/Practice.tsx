@@ -6,6 +6,7 @@ import { finishQuiz, getState, useStore, type RewardResult } from '../lib/store'
 import { Seg } from '../components/Seg';
 import { Ring, CountUp } from '../components/Ring';
 import { Icon } from '../components/Icon';
+import { Aside } from '../components/Aside';
 import { requestVerbTab } from './Verbs';
 
 type Scope = 'all' | 'weak' | 1 | 2 | 3;
@@ -186,7 +187,16 @@ function QuizRun({ questions, scope, onExit, onAgain }: { questions: QuizQuestio
         >
           <div className="card card--glow prompt">
             <p className="eyebrow">{toArabic ? 'Which Arabic word means' : 'What does this mean'}</p>
-            {toArabic ? <p className="display prompt-en">{q.prompt}</p> : <p className="arabic prompt-ar" lang="ar">{q.prompt}</p>}
+            {toArabic ? (
+              <p className="display prompt-en">{q.prompt}</p>
+            ) : (
+              <>
+                <p className="arabic prompt-ar" lang="ar">
+                  {q.prompt}
+                </p>
+                <Aside aside={q.word.aside} className="prompt-aside" />
+              </>
+            )}
             <p className="prompt-hint">{q.hint}</p>
           </div>
 

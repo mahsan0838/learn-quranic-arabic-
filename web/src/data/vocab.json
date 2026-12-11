@@ -193,13 +193,17 @@
       },
       {
         "id": 19,
-        "arabic": "لَيْسَ (لَيْسَتْ)",
+        "arabic": "لَيْسَ",
         "english": "not",
         "urdu": "نہیں ہے (مؤنث کے لیے بھی)",
-        "grammatical_info": "No, No!!! · fg",
+        "grammatical_info": "No, No!!!",
         "frequency": null,
         "category": "negation",
-        "page": 8
+        "page": 8,
+        "aside": {
+          "kind": "feminine",
+          "text": "لَيْسَتْ"
+        }
       },
       {
         "id": 20,
@@ -293,13 +297,17 @@
       },
       {
         "id": 29,
-        "arabic": "...ي (نِي)",
+        "arabic": "...ي",
         "english": "my",
         "urdu": "میرا",
         "grammatical_info": "Whose? · me",
         "frequency": null,
         "category": "pronoun-suffixes",
-        "page": 9
+        "page": 9,
+        "aside": {
+          "kind": "variant",
+          "text": "نِي"
+        }
       },
       {
         "id": 30,
@@ -553,23 +561,31 @@
       },
       {
         "id": 55,
-        "arabic": "يَمِين (أَيْمَان)",
+        "arabic": "يَمِين",
         "english": "right; oath",
         "urdu": "دایاں؛ قسم",
-        "grammatical_info": "Where? · pl",
+        "grammatical_info": "Where?",
         "frequency": null,
         "category": "places",
-        "page": 10
+        "page": 10,
+        "aside": {
+          "kind": "plural",
+          "text": "أَيْمَان"
+        }
       },
       {
         "id": 56,
-        "arabic": "شِمَال (شَمَائِل)",
+        "arabic": "شِمَال",
         "english": "left",
         "urdu": "بایاں",
-        "grammatical_info": "Where? · pl",
+        "grammatical_info": "Where?",
         "frequency": null,
         "category": "places",
-        "page": 10
+        "page": 10,
+        "aside": {
+          "kind": "plural",
+          "text": "شَمَائِل"
+        }
       },
       {
         "id": 57,
@@ -833,23 +849,31 @@
       },
       {
         "id": 83,
-        "arabic": "مَثَل (أَمْثَال)",
+        "arabic": "مَثَل",
         "english": "similitude",
         "urdu": "مثال",
         "grammatical_info": "Miscellaneous",
         "frequency": null,
         "category": "miscellaneous",
-        "page": 11
+        "page": 11,
+        "aside": {
+          "kind": "plural",
+          "text": "أَمْثَال"
+        }
       },
       {
         "id": 84,
-        "arabic": "مِمَّنْ (مِن+مَنْ)",
+        "arabic": "مِمَّنْ",
         "english": "than the one who; from those who",
         "urdu": "اس سے جو؛ ان میں سے جو",
         "grammatical_info": "Miscellaneous",
         "frequency": null,
         "category": "miscellaneous",
-        "page": 11
+        "page": 11,
+        "aside": {
+          "kind": "breakdown",
+          "text": "مِن+مَنْ"
+        }
       },
       {
         "id": 85,
@@ -963,13 +987,17 @@
       },
       {
         "id": 96,
-        "arabic": "أَلَّا (أَنْ+لَا)",
+        "arabic": "أَلَّا",
         "english": "that...not; so as not to",
         "urdu": "کہ نہیں؛ تاکہ نہ",
         "grammatical_info": "When?",
         "frequency": null,
         "category": "time",
-        "page": 11
+        "page": 11,
+        "aside": {
+          "kind": "breakdown",
+          "text": "أَنْ+لَا"
+        }
       },
       {
         "id": 97,
@@ -1213,33 +1241,45 @@
       },
       {
         "id": 121,
-        "arabic": "قَدْ (+فعل)",
+        "arabic": "قَدْ",
         "english": "has (with مَاضِي); surely (with مُضَارِع)",
         "urdu": "تحقیق؛ یقیناً",
         "grammatical_info": "Prefix for verb,...",
         "frequency": null,
         "category": "verb-prefixes",
-        "page": 13
+        "page": 13,
+        "aside": {
+          "kind": "usage",
+          "text": "+فعل"
+        }
       },
       {
         "id": 122,
-        "arabic": "سَ (+فعل)",
+        "arabic": "سَ",
         "english": "will (for near future)",
         "urdu": "عنقریب",
         "grammatical_info": "Prefix for verb,...",
         "frequency": null,
         "category": "verb-prefixes",
-        "page": 13
+        "page": 13,
+        "aside": {
+          "kind": "usage",
+          "text": "+فعل"
+        }
       },
       {
         "id": 123,
-        "arabic": "سَوْفَ (+فعل)",
+        "arabic": "سَوْفَ",
         "english": "will (for future)",
         "urdu": "آئندہ، ضرور",
         "grammatical_info": "Prefix for verb,...",
         "frequency": null,
         "category": "verb-prefixes",
-        "page": 13
+        "page": 13,
+        "aside": {
+          "kind": "usage",
+          "text": "+فعل"
+        }
       },
       {
         "id": 124,
@@ -1253,13 +1293,17 @@
       },
       {
         "id": 125,
-        "arabic": "لَقَدْ (+فعل)",
+        "arabic": "لَقَدْ",
         "english": "indeed",
         "urdu": "یقیناً",
         "grammatical_info": "Prefix for verb,...",
         "frequency": null,
         "category": "verb-prefixes",
-        "page": 13
+        "page": 13,
+        "aside": {
+          "kind": "usage",
+          "text": "+فعل"
+        }
       },
       {
         "id": 126,
@@ -1273,13 +1317,17 @@
       },
       {
         "id": 127,
-        "arabic": "لِ، لْ (أَمْر)",
+        "arabic": "لِ، لْ",
         "english": "let sb do (imperative)",
         "urdu": "چاہیے کہ کرے",
         "grammatical_info": "Prefix for verb,...",
         "frequency": null,
         "category": "verb-prefixes",
-        "page": 13
+        "page": 13,
+        "aside": {
+          "kind": "usage",
+          "text": "أَمْر"
+        }
       },
       {
         "id": 128,
@@ -1363,13 +1411,17 @@
       },
       {
         "id": 136,
-        "arabic": "لَكِنَّ (لَكِنْ)",
+        "arabic": "لَكِنَّ",
         "english": "but, however",
         "urdu": "لیکن",
         "grammatical_info": "Inna",
         "frequency": null,
         "category": "inna-and-sisters",
-        "page": 13
+        "page": 13,
+        "aside": {
+          "kind": "variant",
+          "text": "لَكِنْ"
+        }
       },
       {
         "id": 137,
@@ -1580,33 +1632,45 @@
       },
       {
         "id": 157,
-        "arabic": "أَوَّل (أُولَى)",
+        "arabic": "أَوَّل",
         "english": "first",
         "urdu": "پہلا",
-        "grammatical_info": "Some attributes (of Allah and others) · fg",
+        "grammatical_info": "Some attributes (of Allah and others)",
         "frequency": 82,
         "category": "attributes",
-        "page": 14
+        "page": 14,
+        "aside": {
+          "kind": "feminine",
+          "text": "أُولَى"
+        }
       },
       {
         "id": 158,
-        "arabic": "آخِر (آخِرَة)",
+        "arabic": "آخِر",
         "english": "last",
         "urdu": "آخری",
-        "grammatical_info": "Some attributes (of Allah and others) · fg",
+        "grammatical_info": "Some attributes (of Allah and others)",
         "frequency": 40,
         "category": "attributes",
-        "page": 14
+        "page": 14,
+        "aside": {
+          "kind": "feminine",
+          "text": "آخِرَة"
+        }
       },
       {
         "id": 159,
-        "arabic": "آخَر (أُخْرَى)",
+        "arabic": "آخَر",
         "english": "[other]",
         "urdu": "دوسرا",
         "grammatical_info": "Some attributes (of Allah and others)",
         "frequency": 65,
         "category": "attributes",
-        "page": 14
+        "page": 14,
+        "aside": {
+          "kind": "feminine",
+          "text": "أُخْرَى"
+        }
       },
       {
         "id": 160,
@@ -1860,23 +1924,31 @@
       },
       {
         "id": 185,
-        "arabic": "كَبِير (كَبِيرَة)",
+        "arabic": "كَبِير",
         "english": "big",
         "urdu": "بڑا",
-        "grammatical_info": "Some attributes... · fg",
+        "grammatical_info": "Some attributes...",
         "frequency": 44,
         "category": "attributes",
-        "page": 15
+        "page": 15,
+        "aside": {
+          "kind": "feminine",
+          "text": "كَبِيرَة"
+        }
       },
       {
         "id": 186,
-        "arabic": "كَثِير (كَثِيرَة)",
+        "arabic": "كَثِير",
         "english": "plenty; much",
         "urdu": "بہت",
-        "grammatical_info": "Some attributes... · fg",
+        "grammatical_info": "Some attributes...",
         "frequency": 74,
         "category": "attributes",
-        "page": 15
+        "page": 15,
+        "aside": {
+          "kind": "feminine",
+          "text": "كَثِيرَة"
+        }
       },
       {
         "id": 187,
@@ -1910,13 +1982,17 @@
       },
       {
         "id": 190,
-        "arabic": "قَلِيل (قَلِيلَة)",
+        "arabic": "قَلِيل",
         "english": "little",
         "urdu": "تھوڑا",
-        "grammatical_info": "Some attributes... · fg",
+        "grammatical_info": "Some attributes...",
         "frequency": 71,
         "category": "attributes",
-        "page": 15
+        "page": 15,
+        "aside": {
+          "kind": "feminine",
+          "text": "قَلِيلَة"
+        }
       },
       {
         "id": 191,
@@ -1940,13 +2016,17 @@
       },
       {
         "id": 193,
-        "arabic": "رَسُول (رُسُل)",
+        "arabic": "رَسُول",
         "english": "Messenger",
         "urdu": "رسول",
-        "grammatical_info": "Prophets and Allah's Signs · pl",
+        "grammatical_info": "Prophets and Allah's Signs",
         "frequency": 332,
         "category": "prophets-and-signs",
-        "page": 16
+        "page": 16,
+        "aside": {
+          "kind": "plural",
+          "text": "رُسُل"
+        }
       },
       {
         "id": 194,
@@ -2020,13 +2100,17 @@
       },
       {
         "id": 201,
-        "arabic": "شَيْطَان (شَيَاطِين)",
+        "arabic": "شَيْطَان",
         "english": "Satan",
         "urdu": "شیطان",
-        "grammatical_info": "Prophets and Allah's Signs · pl",
+        "grammatical_info": "Prophets and Allah's Signs",
         "frequency": 88,
         "category": "prophets-and-signs",
-        "page": 16
+        "page": 16,
+        "aside": {
+          "kind": "plural",
+          "text": "شَيَاطِين"
+        }
       },
       {
         "id": 202,
@@ -2060,23 +2144,31 @@
       },
       {
         "id": 205,
-        "arabic": "آيَة (آيَات)",
+        "arabic": "آيَة",
         "english": "sign",
         "urdu": "نشانی، آیت",
-        "grammatical_info": "Prophets and Allah's Signs · pl",
+        "grammatical_info": "Prophets and Allah's Signs",
         "frequency": 382,
         "category": "prophets-and-signs",
-        "page": 16
+        "page": 16,
+        "aside": {
+          "kind": "plural",
+          "text": "آيَات"
+        }
       },
       {
         "id": 206,
-        "arabic": "بَيِّنَة (بَيِّنَات)",
+        "arabic": "بَيِّنَة",
         "english": "evidence",
         "urdu": "واضح دلیل",
-        "grammatical_info": "Prophets and Allah's Signs · pl",
+        "grammatical_info": "Prophets and Allah's Signs",
         "frequency": 71,
         "category": "prophets-and-signs",
-        "page": 16
+        "page": 16,
+        "aside": {
+          "kind": "plural",
+          "text": "بَيِّنَات"
+        }
       },
       {
         "id": 207,
@@ -2100,13 +2192,17 @@
       },
       {
         "id": 209,
-        "arabic": "جَبَل (جِبَال)",
+        "arabic": "جَبَل",
         "english": "mountain",
         "urdu": "پہاڑ",
-        "grammatical_info": "Prophets and Allah's Signs · pl",
+        "grammatical_info": "Prophets and Allah's Signs",
         "frequency": 39,
         "category": "prophets-and-signs",
-        "page": 16
+        "page": 16,
+        "aside": {
+          "kind": "plural",
+          "text": "جِبَال"
+        }
       },
       {
         "id": 210,
@@ -2170,23 +2266,31 @@
       },
       {
         "id": 216,
-        "arabic": "سَمَاء (سَمَاوَات)",
+        "arabic": "سَمَاء",
         "english": "sky",
         "urdu": "آسمان",
-        "grammatical_info": "Prophets and Allah's Signs · pl",
+        "grammatical_info": "Prophets and Allah's Signs",
         "frequency": 310,
         "category": "prophets-and-signs",
-        "page": 16
+        "page": 16,
+        "aside": {
+          "kind": "plural",
+          "text": "سَمَاوَات"
+        }
       },
       {
         "id": 217,
-        "arabic": "صَاحِب (أَصْحَاب)",
+        "arabic": "صَاحِب",
         "english": "companion, fellow",
         "urdu": "ساتھی",
         "grammatical_info": "Last day",
         "frequency": 94,
         "category": "last-day",
-        "page": 17
+        "page": 17,
+        "aside": {
+          "kind": "plural",
+          "text": "أَصْحَاب"
+        }
       },
       {
         "id": 218,
@@ -2260,13 +2364,17 @@
       },
       {
         "id": 225,
-        "arabic": "نَهْر (أَنْهَار)",
+        "arabic": "نَهْر",
         "english": "river",
         "urdu": "نہر",
-        "grammatical_info": "Last day · pl",
+        "grammatical_info": "Last day",
         "frequency": 54,
         "category": "last-day",
-        "page": 17
+        "page": 17,
+        "aside": {
+          "kind": "plural",
+          "text": "أَنْهَار"
+        }
       },
       {
         "id": 226,
@@ -2280,13 +2388,17 @@
       },
       {
         "id": 227,
-        "arabic": "يَوْم (أَيَّام)",
+        "arabic": "يَوْم",
         "english": "day",
         "urdu": "دن",
-        "grammatical_info": "Last day · pl",
+        "grammatical_info": "Last day",
         "frequency": 393,
         "category": "last-day",
-        "page": 17
+        "page": 17,
+        "aside": {
+          "kind": "plural",
+          "text": "أَيَّام"
+        }
       },
       {
         "id": 228,
@@ -2310,13 +2422,17 @@
       },
       {
         "id": 230,
-        "arabic": "أَجْر (أُجُور)",
+        "arabic": "أَجْر",
         "english": "reward",
         "urdu": "اجر",
-        "grammatical_info": "Last day · pl",
+        "grammatical_info": "Last day",
         "frequency": 105,
         "category": "last-day",
-        "page": 17
+        "page": 17,
+        "aside": {
+          "kind": "plural",
+          "text": "أُجُور"
+        }
       },
       {
         "id": 231,
@@ -2380,13 +2496,17 @@
       },
       {
         "id": 237,
-        "arabic": "جَنَّة (جَنَّات)",
+        "arabic": "جَنَّة",
         "english": "garden",
         "urdu": "باغ، جنت",
-        "grammatical_info": "Last day · pl",
+        "grammatical_info": "Last day",
         "frequency": 147,
         "category": "last-day",
-        "page": 17
+        "page": 17,
+        "aside": {
+          "kind": "plural",
+          "text": "جَنَّات"
+        }
       },
       {
         "id": 238,
@@ -2420,13 +2540,17 @@
       },
       {
         "id": 241,
-        "arabic": "أَمْر (أُمُور)",
+        "arabic": "أَمْر",
         "english": "matter; affair",
         "urdu": "معاملہ، کام",
-        "grammatical_info": "Dīn · pl",
+        "grammatical_info": "Dīn",
         "frequency": 13,
         "category": "din",
-        "page": 18
+        "page": 18,
+        "aside": {
+          "kind": "plural",
+          "text": "أُمُور"
+        }
       },
       {
         "id": 242,
@@ -2500,13 +2624,17 @@
       },
       {
         "id": 249,
-        "arabic": "شَهِيد (شُهَدَاء)",
+        "arabic": "شَهِيد",
         "english": "witness, present",
         "urdu": "گواہ، حاضر",
-        "grammatical_info": "Dīn · pl",
+        "grammatical_info": "Dīn",
         "frequency": 56,
         "category": "din",
-        "page": 18
+        "page": 18,
+        "aside": {
+          "kind": "plural",
+          "text": "شُهَدَاء"
+        }
       },
       {
         "id": 250,
@@ -2540,33 +2668,45 @@
       },
       {
         "id": 253,
-        "arabic": "أَحَد (إِحْدَى)",
+        "arabic": "أَحَد",
         "english": "one",
         "urdu": "ایک",
-        "grammatical_info": "Faith · fg",
+        "grammatical_info": "Faith",
         "frequency": 85,
         "category": "faith",
-        "page": 18
+        "page": 18,
+        "aside": {
+          "kind": "feminine",
+          "text": "إِحْدَى"
+        }
       },
       {
         "id": 254,
-        "arabic": "إِلٰه (آلِهَة)",
+        "arabic": "إِلٰه",
         "english": "god; deity",
         "urdu": "معبود",
-        "grammatical_info": "Faith · pl",
+        "grammatical_info": "Faith",
         "frequency": 34,
         "category": "faith",
-        "page": 18
+        "page": 18,
+        "aside": {
+          "kind": "plural",
+          "text": "آلِهَة"
+        }
       },
       {
         "id": 255,
-        "arabic": "شَرِيك (شُرَكَاء)",
+        "arabic": "شَرِيك",
         "english": "partner, associate",
         "urdu": "شریک",
-        "grammatical_info": "Faith · pl",
+        "grammatical_info": "Faith",
         "frequency": 40,
         "category": "faith",
-        "page": 18
+        "page": 18,
+        "aside": {
+          "kind": "plural",
+          "text": "شُرَكَاء"
+        }
       },
       {
         "id": 256,
@@ -2610,13 +2750,17 @@
       },
       {
         "id": 260,
-        "arabic": "كِتَاب (كُتُب)",
+        "arabic": "كِتَاب",
         "english": "book",
         "urdu": "کتاب",
-        "grammatical_info": "Faith · pl",
+        "grammatical_info": "Faith",
         "frequency": 261,
         "category": "faith",
-        "page": 18
+        "page": 18,
+        "aside": {
+          "kind": "plural",
+          "text": "كُتُب"
+        }
       },
       {
         "id": 261,
@@ -2630,13 +2774,17 @@
       },
       {
         "id": 262,
-        "arabic": "مَلَك (مَلَائِكَة)",
+        "arabic": "مَلَك",
         "english": "angel",
         "urdu": "فرشتہ",
-        "grammatical_info": "Faith · pl",
+        "grammatical_info": "Faith",
         "frequency": 88,
         "category": "faith",
-        "page": 18
+        "page": 18,
+        "aside": {
+          "kind": "plural",
+          "text": "مَلَائِكَة"
+        }
       },
       {
         "id": 263,
@@ -2650,13 +2798,17 @@
       },
       {
         "id": 264,
-        "arabic": "وَاحِد (وَاحِدَة)",
+        "arabic": "وَاحِد",
         "english": "one",
         "urdu": "ایک",
-        "grammatical_info": "Faith · fg",
+        "grammatical_info": "Faith",
         "frequency": 61,
         "category": "faith",
-        "page": 18
+        "page": 18,
+        "aside": {
+          "kind": "feminine",
+          "text": "وَاحِدَة"
+        }
       },
       {
         "id": 265,
@@ -2670,23 +2822,31 @@
       },
       {
         "id": 266,
-        "arabic": "حَسَنَة (حَسَنَات)",
+        "arabic": "حَسَنَة",
         "english": "good (deed)",
         "urdu": "نیکی",
-        "grammatical_info": "Deeds · pl",
+        "grammatical_info": "Deeds",
         "frequency": 31,
         "category": "deeds",
-        "page": 19
+        "page": 19,
+        "aside": {
+          "kind": "plural",
+          "text": "حَسَنَات"
+        }
       },
       {
         "id": 267,
-        "arabic": "سَيِّئَة (سَيِّئَات)",
+        "arabic": "سَيِّئَة",
         "english": "evil, bad",
         "urdu": "برائی",
-        "grammatical_info": "Deeds · pl",
+        "grammatical_info": "Deeds",
         "frequency": 68,
         "category": "deeds",
-        "page": 19
+        "page": 19,
+        "aside": {
+          "kind": "plural",
+          "text": "سَيِّئَات"
+        }
       },
       {
         "id": 268,
@@ -2720,13 +2880,17 @@
       },
       {
         "id": 271,
-        "arabic": "ذَنْب (ذُنُوب)",
+        "arabic": "ذَنْب",
         "english": "sin",
         "urdu": "گناہ",
-        "grammatical_info": "Deeds · pl",
+        "grammatical_info": "Deeds",
         "frequency": 37,
         "category": "deeds",
-        "page": 19
+        "page": 19,
+        "aside": {
+          "kind": "plural",
+          "text": "ذُنُوب"
+        }
       },
       {
         "id": 272,
@@ -2750,33 +2914,45 @@
       },
       {
         "id": 274,
-        "arabic": "اِسْم (أَسْمَاء)",
+        "arabic": "اِسْم",
         "english": "name",
         "urdu": "نام",
-        "grammatical_info": "Deeds · pl",
+        "grammatical_info": "Deeds",
         "frequency": 27,
         "category": "deeds",
-        "page": 19
+        "page": 19,
+        "aside": {
+          "kind": "plural",
+          "text": "أَسْمَاء"
+        }
       },
       {
         "id": 275,
-        "arabic": "حَدِيث (أَحَادِيث)",
+        "arabic": "حَدِيث",
         "english": "discourse; speech",
         "urdu": "بات، حدیث",
-        "grammatical_info": "Deeds · pl",
+        "grammatical_info": "Deeds",
         "frequency": 23,
         "category": "deeds",
-        "page": 19
+        "page": 19,
+        "aside": {
+          "kind": "plural",
+          "text": "أَحَادِيث"
+        }
       },
       {
         "id": 276,
-        "arabic": "طَيِّبَة (طَيِّبَات)",
+        "arabic": "طَيِّبَة",
         "english": "good",
         "urdu": "پاکیزہ، اچھا",
-        "grammatical_info": "Deeds · pl",
+        "grammatical_info": "Deeds",
         "frequency": 30,
         "category": "deeds",
-        "page": 19
+        "page": 19,
+        "aside": {
+          "kind": "plural",
+          "text": "طَيِّبَات"
+        }
       },
       {
         "id": 277,
@@ -2900,73 +3076,101 @@
       },
       {
         "id": 289,
-        "arabic": "أُمّ (أُمَّهَات)",
+        "arabic": "أُمّ",
         "english": "mother",
         "urdu": "ماں",
-        "grammatical_info": "Relatives · pl",
+        "grammatical_info": "Relatives",
         "frequency": 35,
         "category": "relatives",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "plural",
+          "text": "أُمَّهَات"
+        }
       },
       {
         "id": 290,
-        "arabic": "أَب، أَبَت (آبَاء)",
+        "arabic": "أَب، أَبَت",
         "english": "father",
         "urdu": "باپ",
-        "grammatical_info": "Relatives · pl",
+        "grammatical_info": "Relatives",
         "frequency": 117,
         "category": "relatives",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "plural",
+          "text": "آبَاء"
+        }
       },
       {
         "id": 291,
-        "arabic": "زَوْج (أَزْوَاج)",
+        "arabic": "زَوْج",
         "english": "wife; husband",
         "urdu": "بیوی؛ شوہر، جوڑا",
-        "grammatical_info": "Relatives · pl",
+        "grammatical_info": "Relatives",
         "frequency": 76,
         "category": "relatives",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "plural",
+          "text": "أَزْوَاج"
+        }
       },
       {
         "id": 292,
-        "arabic": "رَجُل (رِجَال)",
+        "arabic": "رَجُل",
         "english": "man",
         "urdu": "مرد",
-        "grammatical_info": "Relatives · pl",
+        "grammatical_info": "Relatives",
         "frequency": 57,
         "category": "relatives",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "plural",
+          "text": "رِجَال"
+        }
       },
       {
         "id": 293,
-        "arabic": "اِمْرَأَة (نِسَاء)",
+        "arabic": "اِمْرَأَة",
         "english": "woman",
         "urdu": "عورت",
-        "grammatical_info": "Relatives · pl",
+        "grammatical_info": "Relatives",
         "frequency": 83,
         "category": "relatives",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "plural",
+          "text": "نِسَاء"
+        }
       },
       {
         "id": 294,
-        "arabic": "وَلَد (أَوْلَاد)",
+        "arabic": "وَلَد",
         "english": "child",
         "urdu": "بچہ، اولاد",
-        "grammatical_info": "Relatives · pl",
+        "grammatical_info": "Relatives",
         "frequency": 56,
         "category": "relatives",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "plural",
+          "text": "أَوْلَاد"
+        }
       },
       {
         "id": 295,
-        "arabic": "وَالِد (وَالِدَيْن)",
+        "arabic": "وَالِد",
         "english": "father",
         "urdu": "والد",
-        "grammatical_info": "Relatives · dl",
+        "grammatical_info": "Relatives",
         "frequency": 20,
         "category": "relatives",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "dual",
+          "text": "وَالِدَيْن"
+        }
       },
       {
         "id": 296,
@@ -3000,13 +3204,17 @@
       },
       {
         "id": 299,
-        "arabic": "أَخ (أَخُو، أَخَا، أَخِي)",
+        "arabic": "أَخ",
         "english": "brother",
         "urdu": "بھائی",
         "grammatical_info": "Relatives",
         "frequency": 67,
         "category": "relatives",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "variant",
+          "text": "أَخُو، أَخَا، أَخِي"
+        }
       },
       {
         "id": 300,
@@ -3020,23 +3228,31 @@
       },
       {
         "id": 301,
-        "arabic": "وَجْه (وُجُوه)",
+        "arabic": "وَجْه",
         "english": "face",
         "urdu": "چہرہ",
-        "grammatical_info": "Self (body parts) · pl",
+        "grammatical_info": "Self (body parts)",
         "frequency": 72,
         "category": "body-parts",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "plural",
+          "text": "وُجُوه"
+        }
       },
       {
         "id": 302,
-        "arabic": "عَيْن (أَعْيُن)",
+        "arabic": "عَيْن",
         "english": "eye; spring",
         "urdu": "آنکھ؛ چشمہ",
-        "grammatical_info": "Self (body parts) · pl",
+        "grammatical_info": "Self (body parts)",
         "frequency": 47,
         "category": "body-parts",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "plural",
+          "text": "أَعْيُن"
+        }
       },
       {
         "id": 303,
@@ -3060,63 +3276,87 @@
       },
       {
         "id": 305,
-        "arabic": "لِسَان (أَلْسِنَة)",
+        "arabic": "لِسَان",
         "english": "tongue; language",
         "urdu": "زبان",
-        "grammatical_info": "Self (body parts) · pl",
+        "grammatical_info": "Self (body parts)",
         "frequency": 25,
         "category": "body-parts",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "plural",
+          "text": "أَلْسِنَة"
+        }
       },
       {
         "id": 306,
-        "arabic": "قَلْب (قُلُوب)",
+        "arabic": "قَلْب",
         "english": "heart",
         "urdu": "دل",
-        "grammatical_info": "Self (body parts) · pl",
+        "grammatical_info": "Self (body parts)",
         "frequency": 132,
         "category": "body-parts",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "plural",
+          "text": "قُلُوب"
+        }
       },
       {
         "id": 307,
-        "arabic": "صَدْر (صُدُور)",
+        "arabic": "صَدْر",
         "english": "breast",
         "urdu": "سینہ",
-        "grammatical_info": "Self (body parts) · pl",
+        "grammatical_info": "Self (body parts)",
         "frequency": 44,
         "category": "body-parts",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "plural",
+          "text": "صُدُور"
+        }
       },
       {
         "id": 308,
-        "arabic": "يَد (أَيْدِي)",
+        "arabic": "يَد",
         "english": "hand",
         "urdu": "ہاتھ",
-        "grammatical_info": "Self (body parts) · pl",
+        "grammatical_info": "Self (body parts)",
         "frequency": 118,
         "category": "body-parts",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "plural",
+          "text": "أَيْدِي"
+        }
       },
       {
         "id": 309,
-        "arabic": "رِجْل (أَرْجُل)",
+        "arabic": "رِجْل",
         "english": "foot",
         "urdu": "پاؤں",
-        "grammatical_info": "Self (body parts) · pl",
+        "grammatical_info": "Self (body parts)",
         "frequency": 15,
         "category": "body-parts",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "plural",
+          "text": "أَرْجُل"
+        }
       },
       {
         "id": 310,
-        "arabic": "نَفْس (أَنْفُس)",
+        "arabic": "نَفْس",
         "english": "soul",
         "urdu": "جان، نفس",
-        "grammatical_info": "Self (body parts) · pl",
+        "grammatical_info": "Self (body parts)",
         "frequency": 293,
         "category": "body-parts",
-        "page": 20
+        "page": 20,
+        "aside": {
+          "kind": "plural",
+          "text": "أَنْفُس"
+        }
       },
       {
         "id": 311,
@@ -3140,23 +3380,31 @@
       },
       {
         "id": 313,
-        "arabic": "بَيْت (بُيُوت)",
+        "arabic": "بَيْت",
         "english": "house",
         "urdu": "گھر",
-        "grammatical_info": "World · pl",
+        "grammatical_info": "World",
         "frequency": 64,
         "category": "world",
-        "page": 21
+        "page": 21,
+        "aside": {
+          "kind": "plural",
+          "text": "بُيُوت"
+        }
       },
       {
         "id": 314,
-        "arabic": "دَار (دِيَار)",
+        "arabic": "دَار",
         "english": "abode",
         "urdu": "رہنے کی جگہ، گھر",
-        "grammatical_info": "World · pl",
+        "grammatical_info": "World",
         "frequency": 48,
         "category": "world",
-        "page": 21
+        "page": 21,
+        "aside": {
+          "kind": "plural",
+          "text": "دِيَار"
+        }
       },
       {
         "id": 315,
@@ -3170,13 +3418,17 @@
       },
       {
         "id": 316,
-        "arabic": "سَبِيل (سُبُل)",
+        "arabic": "سَبِيل",
         "english": "way",
         "urdu": "راستہ",
-        "grammatical_info": "World · pl",
+        "grammatical_info": "World",
         "frequency": 176,
         "category": "world",
-        "page": 21
+        "page": 21,
+        "aside": {
+          "kind": "plural",
+          "text": "سُبُل"
+        }
       },
       {
         "id": 317,
@@ -3190,13 +3442,17 @@
       },
       {
         "id": 318,
-        "arabic": "عَالَم (عَالَمِين)",
+        "arabic": "عَالَم",
         "english": "world",
         "urdu": "جہان",
-        "grammatical_info": "World · pl",
+        "grammatical_info": "World",
         "frequency": 73,
         "category": "world",
-        "page": 21
+        "page": 21,
+        "aside": {
+          "kind": "plural",
+          "text": "عَالَمِين"
+        }
       },
       {
         "id": 319,
@@ -3210,23 +3466,31 @@
       },
       {
         "id": 320,
-        "arabic": "قَرْيَة (قُرَى)",
+        "arabic": "قَرْيَة",
         "english": "town",
         "urdu": "بستی",
-        "grammatical_info": "World · pl",
+        "grammatical_info": "World",
         "frequency": 57,
         "category": "world",
-        "page": 21
+        "page": 21,
+        "aside": {
+          "kind": "plural",
+          "text": "قُرَى"
+        }
       },
       {
         "id": 321,
-        "arabic": "مَال (أَمْوَال)",
+        "arabic": "مَال",
         "english": "wealth",
         "urdu": "مال",
-        "grammatical_info": "World · pl",
+        "grammatical_info": "World",
         "frequency": 86,
         "category": "world",
-        "page": 21
+        "page": 21,
+        "aside": {
+          "kind": "plural",
+          "text": "أَمْوَال"
+        }
       },
       {
         "id": 322,
@@ -3240,33 +3504,45 @@
       },
       {
         "id": 323,
-        "arabic": "مَسْجِد (مَسَاجِد)",
+        "arabic": "مَسْجِد",
         "english": "mosque",
         "urdu": "مسجد",
-        "grammatical_info": "World · pl",
+        "grammatical_info": "World",
         "frequency": 28,
         "category": "world",
-        "page": 21
+        "page": 21,
+        "aside": {
+          "kind": "plural",
+          "text": "مَسَاجِد"
+        }
       },
       {
         "id": 324,
-        "arabic": "مَكَان (مَكَانَة)",
+        "arabic": "مَكَان",
         "english": "place; abode",
         "urdu": "جگہ، مقام",
         "grammatical_info": "World",
         "frequency": 32,
         "category": "world",
-        "page": 21
+        "page": 21,
+        "aside": {
+          "kind": "variant",
+          "text": "مَكَانَة"
+        }
       },
       {
         "id": 325,
-        "arabic": "أُمَّة (أُمَم)",
+        "arabic": "أُمَّة",
         "english": "community",
         "urdu": "امت",
-        "grammatical_info": "People · pl",
+        "grammatical_info": "People",
         "frequency": 64,
         "category": "people",
-        "page": 21
+        "page": 21,
+        "aside": {
+          "kind": "plural",
+          "text": "أُمَم"
+        }
       },
       {
         "id": 326,
@@ -3300,43 +3576,59 @@
       },
       {
         "id": 329,
-        "arabic": "ذَكَر (ذُكُور)",
+        "arabic": "ذَكَر",
         "english": "male",
         "urdu": "مرد، نر",
-        "grammatical_info": "People · pl",
+        "grammatical_info": "People",
         "frequency": 16,
         "category": "people",
-        "page": 21
+        "page": 21,
+        "aside": {
+          "kind": "plural",
+          "text": "ذُكُور"
+        }
       },
       {
         "id": 330,
-        "arabic": "أُنْثَى (إِنَاث)",
+        "arabic": "أُنْثَى",
         "english": "female",
         "urdu": "عورت، مادہ",
-        "grammatical_info": "People · pl",
+        "grammatical_info": "People",
         "frequency": 30,
         "category": "people",
-        "page": 21
+        "page": 21,
+        "aside": {
+          "kind": "plural",
+          "text": "إِنَاث"
+        }
       },
       {
         "id": 331,
-        "arabic": "عَبْد (عِبَاد)",
+        "arabic": "عَبْد",
         "english": "slave",
         "urdu": "بندہ",
-        "grammatical_info": "People · pl",
+        "grammatical_info": "People",
         "frequency": 126,
         "category": "people",
-        "page": 21
+        "page": 21,
+        "aside": {
+          "kind": "plural",
+          "text": "عِبَاد"
+        }
       },
       {
         "id": 332,
-        "arabic": "عَدُوّ (أَعْدَاء)",
+        "arabic": "عَدُوّ",
         "english": "enemy",
         "urdu": "دشمن",
-        "grammatical_info": "People · pl",
+        "grammatical_info": "People",
         "frequency": 44,
         "category": "people",
-        "page": 21
+        "page": 21,
+        "aside": {
+          "kind": "plural",
+          "text": "أَعْدَاء"
+        }
       },
       {
         "id": 333,
@@ -3370,13 +3662,17 @@
       },
       {
         "id": 336,
-        "arabic": "وَلِيّ (أَوْلِيَاء)",
+        "arabic": "وَلِيّ",
         "english": "protecting friend; guardian",
         "urdu": "دوست، سرپرست",
         "grammatical_info": "People",
         "frequency": 86,
         "category": "people",
-        "page": 21
+        "page": 21,
+        "aside": {
+          "kind": "plural",
+          "text": "أَوْلِيَاء"
+        }
       }
     ]
   },

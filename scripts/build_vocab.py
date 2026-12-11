@@ -12,6 +12,7 @@ Run from the repo root:  python scripts/build_vocab.py
 import glob
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -28,6 +29,44 @@ MODULES = {
         "description": "The most frequent Qur'anic verbs with their past, present, imperative, participle and verbal noun."},
 }
 VERB_FORM_LABELS = ["past", "present", "imperative", "active_participle", "verbal_noun"]
+
+# The PDF prints a second form in brackets after many words: "أُنْثَى (إِنَاث)". The build
+# splits it off as `aside` = {kind, text} so the app can show the word large and the
+# bracketed form small. The transcription keeps the bracket exactly as printed.
+ASIDE_KIND_BY_NOTE = {"pl": "plural", "dl": "dual", "fg": "feminine"}
+# Brackets whose kind isn't given by the note column, classified by reading the page.
+ASIDE_KIND_BY_WORD = {
+    "مَثَل": "plural",      # p. 11, printed without a tag
+    "صَاحِب": "plural",     # p. 17, printed without a tag
+    "وَلِيّ": "plural",     # p. 21, printed without a tag
+    "آخَر": "feminine",     # p. 14 prints (fg
+    "مَكَان": "variant",    # p. 21 مَكَان (مَكَانَة)
+    "أَخ": "variant",       # p. 20 case forms أَخُو، أَخَا، أَخِي
+    "لَكِنَّ": "variant",   # p. 13 lighter form لَكِنْ
+    "...ي": "variant",      # p. 9 ...ي (نِي)
+}
+# Notes that only describe the bracketed form; they move to the aside instead of
+# tagging the headword (otherwise أُنْثَى would be shown with a "pl" tag).
+ASIDE_NOTES = set(ASIDE_KIND_BY_NOTE)
+
+
+def split_aside(arabic, note, where):
+    """'أُنْثَى (إِنَاث)' -> ('أُنْثَى', {'kind': 'plural', 'text': 'إِنَاث'}). Only a trailing bracket splits."""
+    m = re.fullmatch(r"(.+?)\s*\(([^()]+)\)", arabic)
+    if not m:
+        return arabic, None
+    head, inner = m.group(1).strip(), m.group(2).strip()
+    if "فعل" in inner or inner == "أَمْر":
+        kind = "usage"        # (+فعل) followed by a verb; (أَمْر) with the imperative
+    elif "+" in inner:
+        kind = "breakdown"    # (مِن+مَنْ)
+    elif head in ASIDE_KIND_BY_WORD:
+        kind = ASIDE_KIND_BY_WORD[head]
+    elif note in ASIDE_KIND_BY_NOTE:
+        kind = ASIDE_KIND_BY_NOTE[note]
+    else:
+        sys.exit(f"{where}: can't tell what the bracket in {arabic!r} is; add it to ASIDE_KIND_BY_WORD")
+    return head, {"kind": kind, "text": inner}
 
 
 def module_for(page):
@@ -63,6 +102,7 @@ def parse():
                     "frequency": int(freq) if freq else None,
                     "category": category,
                     "module": module_for(page),
+                    "src": f"{os.path.basename(path)}:{lineno}",  # for review tools; not written out
                 }
                 if ";" in arabic:
                     forms = [p.strip() for p in arabic.split(";")]
@@ -71,7 +111,9 @@ def parse():
                     entry["arabic"] = forms[0]
                     entry["forms"] = dict(zip(VERB_FORM_LABELS, forms))
                 else:
-                    entry["arabic"] = arabic
+                    entry["arabic"], aside = split_aside(arabic, entry["note"], f"{path}:{lineno}")
+                    if aside:
+                        entry["aside"] = aside
                 entries.append(entry)
     return entries
 
@@ -113,7 +155,7 @@ def attach_urdu(entries):
 
 def grammatical_info(entry):
     parts = [entry["section"]]
-    if entry["note"]:
+    if entry["note"] and not ("aside" in entry and entry["note"] in ASIDE_NOTES):
         parts.append(entry["note"])
     return " · ".join(parts)
 
@@ -147,6 +189,8 @@ def main():
                 "category": e["category"],
                 "page": e["page"],
             }
+            if "aside" in e:
+                word["aside"] = e["aside"]
             if "forms" in e:
                 word["forms"] = e["forms"]
             words.append(word)

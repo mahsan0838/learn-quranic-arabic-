@@ -16,3 +16,6 @@ build/
 
 # Source material (licensing unclear; keep local)
 source/*.pdf
+source/pages/
+source/review.html
+source/flags.json

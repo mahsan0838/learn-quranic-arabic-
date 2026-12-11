@@ -66,6 +66,15 @@ Run the Phase 3 checks in CI and tests; add a display test for mixed Arabic entr
 - **Deploy note:** the PWA uses `registerType: 'autoUpdate'`, so installed copies pick up the new fonts on their next load.
 - Suffix entries (`...هُ`) show the letter in its standalone form, as the PDF does (p. 9), so no change.
 
+### Phase 2: done (2026-12-11)
+
+- `scripts/make_review.py`: renders pp. 8-45 at 300 dpi to `source/pages/` and writes `source/review.html` (PDF page beside its transcribed rows, with `file.txt:line`; shows Phase 3 flags from `source/flags.json` when present). Local only.
+- `build_vocab.py` splits a trailing bracket into `aside: {kind, text}`: 74 entries (53 plural, 9 feminine, 5 usage, 4 variant, 2 breakdown, 1 dual). Untagged brackets classified by reading pp. 11, 13, 14, 17, 20, 21 (`ASIDE_KIND_BY_WORD`). `يَعْقُوب (إِسْرَائِيل) يُوسُف` (id 198) stays whole: its bracket is mid-way.
+- `pl`/`dl`/`fg` notes that describe the bracket are no longer shown as the word's tag (59 entries), so the quiz hint no longer reads "People · pl" for أُنْثَى.
+- App: `components/Aside.tsx` shows it small under the word in Library tiles, word detail, Study cards and the Arabic→meaning quiz prompt. Meaning→Arabic options show the word only. Library search also matches the bracketed form.
+- Checked: ids, English, Urdu, pages, frequencies and verb forms identical to before; `word (aside)` rebuilds every original string. New `tests/data.test.js`. Build, 18 tests, lint pass. Library tiles, word detail and quiz prompt checked in the built app (headless Edge).
+
 ### Findings to carry into Phase 4
 
 - p. 9, id 29: PDF prints `...يْ (نِي)` (sukun on ي); transcription has `...ي (نِي)`.
+- p. 14, id 159: PDF prints `آخَر (أُخْرَى)` with `(fg`; transcription's note column is empty (the aside is classified feminine via `ASIDE_KIND_BY_WORD` meanwhile).
