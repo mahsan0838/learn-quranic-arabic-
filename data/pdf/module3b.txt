@@ -13,7 +13,7 @@
 رَزَقَ ; يَرْزُقُ ; اُرْزُقْ ; رَازِق ; رِزْق | to provide | | 122 | verb-nasara-yansuru
 ## 28 | First letter of the root is و or ي (مِثَال)
 وَذَرَ ; يَذَرُ ; ذَرْ ; وَاذِر ; وَذْر | to leave behind | | 45 | verb-initial-weak
-وَضَعَ ; يَضَعُ ; ضَعْ ; وَاضِع ; وُضْع | to put; to set | | 22 | verb-initial-weak
+وَضَعَ ; يَضَعُ ; ضَعْ ; وَاضِع ; وَضْع | to put; to set | printed: verbal_noun=وُضْع | 22 | verb-initial-weak
 وَقَعَ ; يَقَعُ ; قَعْ ; وَاقِع ; وُقُوع | to befall | | 20 | verb-initial-weak
 وَهَبَ ; يَهَبُ ; هَبْ ; وَاهِب ; وَهْب | to grant | | 23 | verb-initial-weak
 وَجَدَ ; يَجِدُ ; جِدْ ; وَاجِد ; وُجُود | to find | | 107 | verb-initial-weak
@@ -22,7 +22,7 @@
 وَصَفَ ; يَصِفُ ; صِفْ ; وَاصِف ; وَصْف | to describe; to ascribe | | 14 | verb-initial-weak
 وَعَدَ ; يَعِدُ ; عِدْ ; وَاعِد ; وَعْد | to promise | | 124 | verb-initial-weak
 وَقَى ; يَقِي ; قِ ; وَاقٍ ; وِقَايَة | to protect; to save | | 19 | verb-initial-weak
-وَسِعَ ; يَوْسَعُ ; اِيْسَعْ ; وَاسِع ; سَعَة | to embrace; to comprehend | as printed | 25 | verb-initial-weak
+وَسِعَ ; يَسَعُ ; سَعْ ; وَاسِع ; سَعَة | to embrace; to comprehend | printed: present=يَوْسَعُ, imperative=اِيْسَعْ | 25 | verb-initial-weak
 ## 29 | Second letter of the root is و or ي (أَجْوَف)
 تَابَ ; يَتُوبُ ; تُبْ ; تَائِب ; تَوْبَة | to repent | | 72 | verb-hollow
 ذَاقَ ; يَذُوقُ ; ذُقْ ; ذَائِق ; ذَوْق | to taste | | 42 | verb-hollow
@@ -31,8 +31,8 @@
 قَامَ ; يَقُومُ ; قُمْ ; قَائِم ; قِيَام | to stand up; to raise | | 55 | verb-hollow
 كَانَ ; يَكُونُ ; كُنْ ; كَائِن ; كَوْن | to be | | 1361 | verb-hollow
 مَاتَ ; يَمُوتُ ; مُتْ ; مَائِت ; مَوْت | to die | | 93 | verb-hollow
-خَافَ ; يَخَافُ ; خَفْ ; خَائِف ; خَوْف | to be afraid | | 112 | verb-hollow
-كَادَ ; يَكَادُ ; كَدْ ; كَائِد ; كَوْد | to become nigh; to be close to | | 24 | verb-hollow
+خَافَ ; يَخَافُ ; خَفْ ; خَائِف ; خَوْف | to be afraid | printed: imperative=خِفْ | 112 | verb-hollow
+كَادَ ; يَكَادُ ; كَدْ ; كَائِد ; كَوْد | to become nigh; to be close to | printed: imperative=كِدْ | 24 | verb-hollow
 كَادَ ; يَكِيدُ ; كِدْ ; كَائِد ; كَيْد | to plot against | | 35 | verb-hollow
 زَادَ ; يَزِيدُ ; زِدْ ; زَائِد ; زِيَادَة | to increase | | 51 | verb-hollow
 ## 31 | Anyone of the 3 letters of the root is hamzah (مَهْمُوز)

@@ -4257,6 +4257,9 @@
           "imperative": "اُنْظُرْ",
           "active_participle": "نَاظِر",
           "verbal_noun": "نَظَر"
+        },
+        "printed": {
+          "verbal_noun": "نَظَرَ"
         }
       },
       {
@@ -4410,6 +4413,9 @@
           "imperative": "اِكْذِبْ",
           "active_participle": "كَاذِب",
           "verbal_noun": "كَذِب"
+        },
+        "printed": {
+          "verbal_noun": "كَذِبَ"
         }
       },
       {
@@ -4764,9 +4770,12 @@
         "forms": {
           "past": "غَرَّ",
           "present": "يَغُرُّ",
-          "imperative": "اغْرُرْ",
+          "imperative": "اُغْرُرْ",
           "active_participle": "غَارّ",
           "verbal_noun": "غُرُور"
+        },
+        "printed": {
+          "imperative": "اِغْرُرْ"
         }
       },
       {
@@ -4815,9 +4824,12 @@
         "forms": {
           "past": "وَدَّ",
           "present": "يَوَدُّ",
-          "imperative": "اَوْدَدْ",
+          "imperative": "اِيدَدْ",
           "active_participle": "وَادّ",
           "verbal_noun": "وُدّ"
+        },
+        "printed": {
+          "imperative": "اَوْدَدْ"
         }
       },
       {
@@ -4851,6 +4863,9 @@
           "present": "يَضَعُ",
           "imperative": "ضَعْ",
           "active_participle": "وَاضِع",
+          "verbal_noun": "وَضْع"
+        },
+        "printed": {
           "verbal_noun": "وُضْع"
         }
       },
@@ -4995,16 +5010,20 @@
         "arabic": "وَسِعَ",
         "english": "to embrace; to comprehend",
         "urdu": "سمانا؛ گھیرنا",
-        "grammatical_info": "First letter of the root is و or ي (مِثَال) · as printed",
+        "grammatical_info": "First letter of the root is و or ي (مِثَال)",
         "frequency": 25,
         "category": "verb-initial-weak",
         "page": 28,
         "forms": {
           "past": "وَسِعَ",
-          "present": "يَوْسَعُ",
-          "imperative": "اِيْسَعْ",
+          "present": "يَسَعُ",
+          "imperative": "سَعْ",
           "active_participle": "وَاسِع",
           "verbal_noun": "سَعَة"
+        },
+        "printed": {
+          "present": "يَوْسَعُ",
+          "imperative": "اِيْسَعْ"
         }
       },
       {
@@ -5141,6 +5160,9 @@
           "imperative": "خَفْ",
           "active_participle": "خَائِف",
           "verbal_noun": "خَوْف"
+        },
+        "printed": {
+          "imperative": "خِفْ"
         }
       },
       {
@@ -5158,6 +5180,9 @@
           "imperative": "كَدْ",
           "active_participle": "كَائِد",
           "verbal_noun": "كَوْد"
+        },
+        "printed": {
+          "imperative": "كِدْ"
         }
       },
       {
@@ -5362,6 +5387,9 @@
           "imperative": "اِخْشَ",
           "active_participle": "خَاشٍ",
           "verbal_noun": "خَشْيَة"
+        },
+        "printed": {
+          "verbal_noun": "خَشِيَّة"
         }
       },
       {

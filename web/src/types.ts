@@ -22,6 +22,8 @@ export type Word = {
   category: string;
   page: number;
   forms?: VerbForms;
+  // Forms the booklet prints differently (likely misprints); `forms` holds the standard form.
+  printed?: Partial<VerbForms>;
 };
 
 export type Grade = 'again' | 'good' | 'easy';

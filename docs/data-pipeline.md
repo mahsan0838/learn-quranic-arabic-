@@ -10,6 +10,10 @@ source/80_percent.pdf
 data/pdf/conjugation.json     sample verb tables from pp. 42-45 (copied to web/src/data/)
 ```
 
+## Booklet misprints
+
+Where the booklet prints a verb form that is a likely misprint, the row holds the standard form and the note column records the printed one: `printed: imperative=خِفْ` (several: `printed: present=يَوْسَعُ, imperative=اِيْسَعْ`; keys are the verb form names). The build turns it into `printed` in vocab.json and the word detail shows it small under the form. The list is in `docs/arabic-review-plan.md` (Phase 4).
+
 ## Bracketed forms
 
 The PDF prints a second form in brackets after many words: `أُنْثَى (إِنَاث)`. The `.txt` files keep it exactly as printed; `build_vocab.py` splits a trailing bracket into `aside: {kind, text}` (`plural`, `dual`, `feminine`, `variant`, `breakdown`, `usage`) so the app shows the word large and the bracketed form small. The kind comes from the note column (`pl`, `dl`, `fg`), from the bracket itself (`+فعل`, `أَمْر` = usage; `+` = breakdown), or from `ASIDE_KIND_BY_WORD` for brackets printed without a tag. The build stops on a bracket it can't classify. A note that only describes the bracket (`pl`, `dl`, `fg`) is not shown as a tag on the word.

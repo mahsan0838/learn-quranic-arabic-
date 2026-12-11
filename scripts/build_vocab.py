@@ -94,6 +94,17 @@ def parse():
                 if len(cols) != 5:
                     sys.exit(f"{path}:{lineno}: expected 5 columns, got {len(cols)}: {line}")
                 arabic, english, note, freq, category = cols
+                # "printed: imperative=خِفْ, present=..." marks a likely misprint in the booklet:
+                # the row holds the standard form, the booklet's form is kept for reference.
+                printed = None
+                if note.startswith("printed:"):
+                    printed = {}
+                    for part in note[len("printed:"):].split(","):
+                        key, _, value = part.strip().partition("=")
+                        if key not in VERB_FORM_LABELS or not value:
+                            sys.exit(f"{path}:{lineno}: 'printed:' needs form=text with a form from {VERB_FORM_LABELS}")
+                        printed[key] = value.strip()
+                    note = ""
                 entry = {
                     "page": page,
                     "section": section,
@@ -104,6 +115,8 @@ def parse():
                     "module": module_for(page),
                     "src": f"{os.path.basename(path)}:{lineno}",  # for review tools; not written out
                 }
+                if printed:
+                    entry["printed"] = printed
                 if ";" in arabic:
                     forms = [p.strip() for p in arabic.split(";")]
                     if len(forms) != len(VERB_FORM_LABELS):
@@ -193,6 +206,8 @@ def main():
                 word["aside"] = e["aside"]
             if "forms" in e:
                 word["forms"] = e["forms"]
+            if "printed" in e:
+                word["printed"] = e["printed"]
             words.append(word)
             next_id += 1
         out[f"module_{module_id}"] = {

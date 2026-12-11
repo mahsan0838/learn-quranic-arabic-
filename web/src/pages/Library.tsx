@@ -167,7 +167,7 @@ function WordDetail({ word }: { word: Word }) {
         </p>
       )}
 
-      {word.forms && <WordForms forms={word.forms} />}
+      {word.forms && <WordForms forms={word.forms} printed={word.printed} />}
 
       {HAS_URDU && word.urdu && language !== 'urdu' && (
         <p className="urdu-note">

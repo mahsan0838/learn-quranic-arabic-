@@ -51,7 +51,7 @@ Run the Phase 3 checks in CI and tests; add a display test for mixed Arabic entr
 
 ## Open decisions
 
-1. When the PDF itself has a typo or non-standard form (e.g. `اِيْسَعْ`): recommended to show the correct form, keep the printed one in a note, log both.
+1. ~~When the PDF itself has a typo or non-standard form~~ **Decided:** show the standard form, keep the printed one (`printed:`), shown small in the word detail.
 2. Who signs off the rows flagged as uncertain (an Arabic-literate person; a short list, not all entries).
 3. Keep the PDF's pausal forms (`رَبّ`, `بَعْد`): recommended yes.
 
@@ -103,7 +103,7 @@ Every row on pp. 8-41 (570 entries, 206 verbs × 5 forms, frequencies, notes, En
 
 `بَصُرَ يَبْصُرُ اُبْصُرْ` (p. 26) confirmed as printed; `check_arabic.py` now records it as checked (`CONFIRMED`), so `--strict` passes with 0 errors and 0 warnings.
 
-**Book typos or oddities, left as they are pending decision 1** (our row keeps the form shown):
+**Book typos or oddities.** Decision 1 taken (2026-12-11): the app shows the standard form; the booklet's form is kept in the row as `printed: form=text` (note column), built into `printed` in vocab.json, and shown small under the form in the word detail ("booklet: …"). Before the decision our rows held:
 
 | Row | PDF prints | Standard form | Our row |
 | --- | --- | --- | --- |

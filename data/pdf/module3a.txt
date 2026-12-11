@@ -22,7 +22,7 @@
 قَضَى ; يَقْضِي ; اِقْضِ ; قَاضٍ ; قَضَاء | to decree; to fulfil | | 62 | verb-weak-last
 كَفَى ; يَكْفِي ; اِكْفِ ; كَافٍ ; كِفَايَة | to suffice | | 32 | verb-weak-last
 هَدَى ; يَهْدِي ; اِهْدِ ; هَادٍ ; هُدًى | to guide; to direct | | 163 | verb-weak-last
-خَشِيَ ; يَخْشَى ; اِخْشَ ; خَاشٍ ; خَشْيَة | to fear | | 48 | verb-weak-last
+خَشِيَ ; يَخْشَى ; اِخْشَ ; خَاشٍ ; خَشْيَة | to fear | printed: verbal_noun=خَشِيَّة | 48 | verb-weak-last
 رَضِيَ ; يَرْضَى ; اِرْضَ ; رَاضٍ ; رِضْوَان | to be satisfied, to be content | | 57 | verb-weak-last
 نَسِيَ ; يَنْسَى ; اِنْسَ ; نَاسٍ ; نِسْيَان | to forget | | 36 | verb-weak-last
 ## 24 | فعل ثلاثي مجرد نصر ينصر
@@ -37,7 +37,7 @@
 كَتَبَ ; يَكْتُبُ ; اُكْتُبْ ; كَاتِب ; كِتَابَة | to prescribe; to write | | 56 | verb-nasara-yansuru
 كَفَرَ ; يَكْفُرُ ; اُكْفُرْ ; كَافِر ; كُفْر | to disbelieve; to be ungrateful | | 461 | verb-nasara-yansuru
 مَكَرَ ; يَمْكُرُ ; اُمْكُرْ ; مَاكِر ; مَكْر | to plot | | 43 | verb-nasara-yansuru
-نَظَرَ ; يَنْظُرُ ; اُنْظُرْ ; نَاظِر ; نَظَر | to look; to wait | | 95 | verb-nasara-yansuru
+نَظَرَ ; يَنْظُرُ ; اُنْظُرْ ; نَاظِر ; نَظَر | to look; to wait | printed: verbal_noun=نَظَرَ | 95 | verb-nasara-yansuru
 ## 25 | فعل ثلاثي مجرد ضرب يضرب
 ضَرَبَ ; يَضْرِبُ ; اِضْرِبْ ; ضَارِب ; ضَرْب | to strike | | 58 | verb-daraba-yadribu
 حَمَلَ ; يَحْمِلُ ; اِحْمِلْ ; حَامِل ; حَمْل | to carry; to bear | | 50 | verb-daraba-yadribu
@@ -47,7 +47,7 @@
 عَقَلَ ; يَعْقِلُ ; اِعْقِلْ ; عَاقِل ; عَقْل | to understand; to comprehend | | 49 | verb-daraba-yadribu
 غَفَرَ ; يَغْفِرُ ; اِغْفِرْ ; غَافِر ; مَغْفِرَة | to forgive; to cover | | 95 | verb-daraba-yadribu
 قَدَرَ ; يَقْدِرُ ; اِقْدِرْ ; قَادِر ; قَدْر، قُدْرَة | to decree; to have power | | 47 | verb-daraba-yadribu
-كَذَبَ ; يَكْذِبُ ; اِكْذِبْ ; كَاذِب ; كَذِب | to lie | | 76 | verb-daraba-yadribu
+كَذَبَ ; يَكْذِبُ ; اِكْذِبْ ; كَاذِب ; كَذِب | to lie | printed: verbal_noun=كَذِبَ | 76 | verb-daraba-yadribu
 كَسَبَ ; يَكْسِبُ ; اِكْسِبْ ; كَاسِب ; كَسْب | to earn | | 62 | verb-daraba-yadribu
 مَلَكَ ; يَمْلِكُ ; اِمْلِكْ ; مَالِك ; مِلْك | to possess | | 49 | verb-daraba-yadribu
 ## 26 | فعل ثلاثي مجرد سمع يسمع
@@ -70,7 +70,7 @@
 ضَلَّ ; يَضِلُّ ; اِضْلِلْ ; ضَالّ ; ضَلَالَة | to go astray; to err; to waste | | 113 | verb-doubled
 ظَنَّ ; يَظُنُّ ; اُظْنُنْ ; ظَانّ ; ظَنّ | to think; to believe | | 68 | verb-doubled
 عَدَّ ; يَعُدُّ ; اُعْدُدْ ; عَادّ ; عَدّ | to count | | 17 | verb-doubled
-غَرَّ ; يَغُرُّ ; اغْرُرْ ; غَارّ ; غُرُور | to beguile | | 24 | verb-doubled
+غَرَّ ; يَغُرُّ ; اُغْرُرْ ; غَارّ ; غُرُور | to beguile | printed: imperative=اِغْرُرْ | 24 | verb-doubled
 مَدَّ ; يَمُدُّ ; اُمْدُدْ ; مَادّ ; مَدّ | to spread out; to stretch | | 17 | verb-doubled
 مَسَّ ; يَمَسُّ ; اِمْسَسْ ; مَاسّ ; مَسّ | to touch | | 58 | verb-doubled
-وَدَّ ; يَوَدُّ ; اَوْدَدْ ; وَادّ ; وُدّ | to love; to wish | | 18 | verb-doubled
+وَدَّ ; يَوَدُّ ; اِيدَدْ ; وَادّ ; وُدّ | to love; to wish | printed: imperative=اَوْدَدْ | 18 | verb-doubled
