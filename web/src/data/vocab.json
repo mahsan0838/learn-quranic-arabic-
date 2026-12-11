@@ -819,7 +819,7 @@
       },
       {
         "id": 80,
-        "arabic": "بِئْس",
+        "arabic": "بِئْسَ",
         "english": "what an evil...",
         "urdu": "کیا ہی برا...",
         "grammatical_info": "Miscellaneous",
@@ -872,12 +872,12 @@
         "page": 11,
         "aside": {
           "kind": "breakdown",
-          "text": "مِن+مَنْ"
+          "text": "مِنْ+مَنْ"
         }
       },
       {
         "id": 85,
-        "arabic": "قَبْل",
+        "arabic": "قَبْلَ",
         "english": "before",
         "urdu": "پہلے",
         "grammatical_info": "When?",
@@ -1411,7 +1411,7 @@
       },
       {
         "id": 136,
-        "arabic": "لَكِنَّ",
+        "arabic": "لٰكِنَّ",
         "english": "but, however",
         "urdu": "لیکن",
         "grammatical_info": "Inna",
@@ -1420,7 +1420,7 @@
         "page": 13,
         "aside": {
           "kind": "variant",
-          "text": "لَكِنْ"
+          "text": "لٰكِنْ"
         }
       },
       {
@@ -3090,7 +3090,7 @@
       },
       {
         "id": 290,
-        "arabic": "أَب، أَبَت",
+        "arabic": "أَب، أَبَتِ",
         "english": "father",
         "urdu": "باپ",
         "grammatical_info": "Relatives",
@@ -3693,7 +3693,7 @@
         "forms": {
           "past": "فَعَلَ",
           "present": "يَفْعَلُ",
-          "imperative": "افْعَلْ",
+          "imperative": "اِفْعَلْ",
           "active_participle": "فَاعِل",
           "verbal_noun": "فِعْل"
         }
@@ -3710,7 +3710,7 @@
         "forms": {
           "past": "فَتَحَ",
           "present": "يَفْتَحُ",
-          "imperative": "افْتَحْ",
+          "imperative": "اِفْتَحْ",
           "active_participle": "فَاتِح",
           "verbal_noun": "فَتْح"
         }
@@ -3727,7 +3727,7 @@
         "forms": {
           "past": "بَعَثَ",
           "present": "يَبْعَثُ",
-          "imperative": "ابْعَثْ",
+          "imperative": "اِبْعَثْ",
           "active_participle": "بَاعِث",
           "verbal_noun": "بَعْث"
         }
@@ -3744,7 +3744,7 @@
         "forms": {
           "past": "جَعَلَ",
           "present": "يَجْعَلُ",
-          "imperative": "اجْعَلْ",
+          "imperative": "اِجْعَلْ",
           "active_participle": "جَاعِل",
           "verbal_noun": "جَعْل"
         }
@@ -3761,7 +3761,7 @@
         "forms": {
           "past": "جَمَعَ",
           "present": "يَجْمَعُ",
-          "imperative": "اجْمَعْ",
+          "imperative": "اِجْمَعْ",
           "active_participle": "جَامِع",
           "verbal_noun": "جَمْع"
         }
@@ -3778,7 +3778,7 @@
         "forms": {
           "past": "ذَهَبَ",
           "present": "يَذْهَبُ",
-          "imperative": "اذْهَبْ",
+          "imperative": "اِذْهَبْ",
           "active_participle": "ذَاهِب",
           "verbal_noun": "ذَهَاب"
         }
@@ -3795,7 +3795,7 @@
         "forms": {
           "past": "رَفَعَ",
           "present": "يَرْفَعُ",
-          "imperative": "ارْفَعْ",
+          "imperative": "اِرْفَعْ",
           "active_participle": "رَافِع",
           "verbal_noun": "رَفْع"
         }
@@ -3812,7 +3812,7 @@
         "forms": {
           "past": "سَحَرَ",
           "present": "يَسْحَرُ",
-          "imperative": "اسْحَرْ",
+          "imperative": "اِسْحَرْ",
           "active_participle": "سَاحِر",
           "verbal_noun": "سِحْر"
         }
@@ -3829,7 +3829,7 @@
         "forms": {
           "past": "صَلَحَ",
           "present": "يَصْلَحُ",
-          "imperative": "اصْلَحْ",
+          "imperative": "اِصْلَحْ",
           "active_participle": "صَالِح",
           "verbal_noun": "مَصْلَحَة"
         }
@@ -3846,7 +3846,7 @@
         "forms": {
           "past": "لَعَنَ",
           "present": "يَلْعَنُ",
-          "imperative": "الْعَنْ",
+          "imperative": "اِلْعَنْ",
           "active_participle": "لَاعِن",
           "verbal_noun": "لَعْن"
         }
@@ -3863,7 +3863,7 @@
         "forms": {
           "past": "نَفَعَ",
           "present": "يَنْفَعُ",
-          "imperative": "انْفَعْ",
+          "imperative": "اِنْفَعْ",
           "active_participle": "نَافِع",
           "verbal_noun": "نَفْع"
         }
@@ -4271,7 +4271,7 @@
         "forms": {
           "past": "ضَرَبَ",
           "present": "يَضْرِبُ",
-          "imperative": "اضْرِبْ",
+          "imperative": "اِضْرِبْ",
           "active_participle": "ضَارِب",
           "verbal_noun": "ضَرْب"
         }
@@ -4288,7 +4288,7 @@
         "forms": {
           "past": "حَمَلَ",
           "present": "يَحْمِلُ",
-          "imperative": "احْمِلْ",
+          "imperative": "اِحْمِلْ",
           "active_participle": "حَامِل",
           "verbal_noun": "حَمْل"
         }
@@ -4305,7 +4305,7 @@
         "forms": {
           "past": "صَبَرَ",
           "present": "يَصْبِرُ",
-          "imperative": "اصْبِرْ",
+          "imperative": "اِصْبِرْ",
           "active_participle": "صَابِر",
           "verbal_noun": "صَبْر"
         }
@@ -4322,7 +4322,7 @@
         "forms": {
           "past": "ظَلَمَ",
           "present": "يَظْلِمُ",
-          "imperative": "اظْلِمْ",
+          "imperative": "اِظْلِمْ",
           "active_participle": "ظَالِم",
           "verbal_noun": "ظُلْم"
         }
@@ -4339,7 +4339,7 @@
         "forms": {
           "past": "عَرَفَ",
           "present": "يَعْرِفُ",
-          "imperative": "اعْرِفْ",
+          "imperative": "اِعْرِفْ",
           "active_participle": "عَارِف",
           "verbal_noun": "مَعْرِفَة"
         }
@@ -4356,7 +4356,7 @@
         "forms": {
           "past": "عَقَلَ",
           "present": "يَعْقِلُ",
-          "imperative": "اعْقِلْ",
+          "imperative": "اِعْقِلْ",
           "active_participle": "عَاقِل",
           "verbal_noun": "عَقْل"
         }
@@ -4373,7 +4373,7 @@
         "forms": {
           "past": "غَفَرَ",
           "present": "يَغْفِرُ",
-          "imperative": "اغْفِرْ",
+          "imperative": "اِغْفِرْ",
           "active_participle": "غَافِر",
           "verbal_noun": "مَغْفِرَة"
         }
@@ -4390,7 +4390,7 @@
         "forms": {
           "past": "قَدَرَ",
           "present": "يَقْدِرُ",
-          "imperative": "اقْدِرْ",
+          "imperative": "اِقْدِرْ",
           "active_participle": "قَادِر",
           "verbal_noun": "قَدْر، قُدْرَة"
         }
@@ -4407,7 +4407,7 @@
         "forms": {
           "past": "كَذَبَ",
           "present": "يَكْذِبُ",
-          "imperative": "اكْذِبْ",
+          "imperative": "اِكْذِبْ",
           "active_participle": "كَاذِب",
           "verbal_noun": "كَذِب"
         }
@@ -4424,7 +4424,7 @@
         "forms": {
           "past": "كَسَبَ",
           "present": "يَكْسِبُ",
-          "imperative": "اكْسِبْ",
+          "imperative": "اِكْسِبْ",
           "active_participle": "كَاسِب",
           "verbal_noun": "كَسْب"
         }
@@ -4441,7 +4441,7 @@
         "forms": {
           "past": "مَلَكَ",
           "present": "يَمْلِكُ",
-          "imperative": "امْلِكْ",
+          "imperative": "اِمْلِكْ",
           "active_participle": "مَالِك",
           "verbal_noun": "مِلْك"
         }
@@ -4458,7 +4458,7 @@
         "forms": {
           "past": "سَمِعَ",
           "present": "يَسْمَعُ",
-          "imperative": "اسْمَعْ",
+          "imperative": "اِسْمَعْ",
           "active_participle": "سَامِع",
           "verbal_noun": "سَمَاعَة"
         }
@@ -4475,7 +4475,7 @@
         "forms": {
           "past": "حَزِنَ",
           "present": "يَحْزَنُ",
-          "imperative": "احْزَنْ",
+          "imperative": "اِحْزَنْ",
           "active_participle": "حَازِن",
           "verbal_noun": "حُزْن"
         }
@@ -4485,16 +4485,16 @@
         "arabic": "حَسِبَ",
         "english": "to think; to consider",
         "urdu": "گمان کرنا؛ سمجھنا",
-        "grammatical_info": "فعل ثلاثي مجرد سمع يسمع · check",
+        "grammatical_info": "فعل ثلاثي مجرد سمع يسمع",
         "frequency": 46,
         "category": "verb-sami'a-yasma'u",
         "page": 26,
         "forms": {
           "past": "حَسِبَ",
           "present": "يَحْسَبُ",
-          "imperative": "احْسَبْ",
+          "imperative": "اِحْسَبْ",
           "active_participle": "حَاسِب",
-          "verbal_noun": "حِسْب"
+          "verbal_noun": "حَسْب"
         }
       },
       {
@@ -4509,7 +4509,7 @@
         "forms": {
           "past": "حَفِظَ",
           "present": "يَحْفَظُ",
-          "imperative": "احْفَظْ",
+          "imperative": "اِحْفَظْ",
           "active_participle": "حَافِظ",
           "verbal_noun": "حِفْظ"
         }
@@ -4526,7 +4526,7 @@
         "forms": {
           "past": "خَسِرَ",
           "present": "يَخْسَرُ",
-          "imperative": "اخْسَرْ",
+          "imperative": "اِخْسَرْ",
           "active_participle": "خَاسِر",
           "verbal_noun": "خُسْر"
         }
@@ -4543,7 +4543,7 @@
         "forms": {
           "past": "رَحِمَ",
           "present": "يَرْحَمُ",
-          "imperative": "ارْحَمْ",
+          "imperative": "اِرْحَمْ",
           "active_participle": "رَاحِم",
           "verbal_noun": "رَحْمَة"
         }
@@ -4560,7 +4560,7 @@
         "forms": {
           "past": "شَهِدَ",
           "present": "يَشْهَدُ",
-          "imperative": "اشْهَدْ",
+          "imperative": "اِشْهَدْ",
           "active_participle": "شَاهِد",
           "verbal_noun": "شُهُود"
         }
@@ -4577,7 +4577,7 @@
         "forms": {
           "past": "عَلِمَ",
           "present": "يَعْلَمُ",
-          "imperative": "اعْلَمْ",
+          "imperative": "اِعْلَمْ",
           "active_participle": "عَالِم",
           "verbal_noun": "عِلْم"
         }
@@ -4594,7 +4594,7 @@
         "forms": {
           "past": "عَمِلَ",
           "present": "يَعْمَلُ",
-          "imperative": "اعْمَلْ",
+          "imperative": "اِعْمَلْ",
           "active_participle": "عَامِل",
           "verbal_noun": "عَمَل"
         }
@@ -4611,7 +4611,7 @@
         "forms": {
           "past": "كَرِهَ",
           "present": "يَكْرَهُ",
-          "imperative": "اكْرَهْ",
+          "imperative": "اِكْرَهْ",
           "active_participle": "كَارِه",
           "verbal_noun": "كُرْه"
         }
@@ -4645,7 +4645,7 @@
         "forms": {
           "past": "حَيَّ",
           "present": "يَحْيَا",
-          "imperative": "احْيَ",
+          "imperative": "اِحْيَ",
           "active_participle": "حَيّ",
           "verbal_noun": "حَيَاة"
         }
@@ -4798,7 +4798,7 @@
         "forms": {
           "past": "مَسَّ",
           "present": "يَمَسُّ",
-          "imperative": "امْسَسْ",
+          "imperative": "اِمْسَسْ",
           "active_participle": "مَاسّ",
           "verbal_noun": "مَسّ"
         }
@@ -5257,7 +5257,7 @@
         "forms": {
           "past": "بَغَى",
           "present": "يَبْغِي",
-          "imperative": "ابْغِ",
+          "imperative": "اِبْغِ",
           "active_participle": "بَاغٍ",
           "verbal_noun": "بَغْي"
         }
@@ -5274,7 +5274,7 @@
         "forms": {
           "past": "جَرَى",
           "present": "يَجْرِي",
-          "imperative": "اجْرِ",
+          "imperative": "اِجْرِ",
           "active_participle": "جَارٍ",
           "verbal_noun": "جَرَيَان"
         }
@@ -5291,7 +5291,7 @@
         "forms": {
           "past": "جَزَى",
           "present": "يَجْزِي",
-          "imperative": "اجْزِ",
+          "imperative": "اِجْزِ",
           "active_participle": "جَازٍ",
           "verbal_noun": "جَزَاء"
         }
@@ -5308,7 +5308,7 @@
         "forms": {
           "past": "قَضَى",
           "present": "يَقْضِي",
-          "imperative": "اقْضِ",
+          "imperative": "اِقْضِ",
           "active_participle": "قَاضٍ",
           "verbal_noun": "قَضَاء"
         }
@@ -5325,7 +5325,7 @@
         "forms": {
           "past": "كَفَى",
           "present": "يَكْفِي",
-          "imperative": "اكْفِ",
+          "imperative": "اِكْفِ",
           "active_participle": "كَافٍ",
           "verbal_noun": "كِفَايَة"
         }
@@ -5342,7 +5342,7 @@
         "forms": {
           "past": "هَدَى",
           "present": "يَهْدِي",
-          "imperative": "اهْدِ",
+          "imperative": "اِهْدِ",
           "active_participle": "هَادٍ",
           "verbal_noun": "هُدًى"
         }
@@ -5359,7 +5359,7 @@
         "forms": {
           "past": "خَشِيَ",
           "present": "يَخْشَى",
-          "imperative": "اخْشَ",
+          "imperative": "اِخْشَ",
           "active_participle": "خَاشٍ",
           "verbal_noun": "خَشْيَة"
         }
@@ -5376,7 +5376,7 @@
         "forms": {
           "past": "رَضِيَ",
           "present": "يَرْضَى",
-          "imperative": "ارْضَ",
+          "imperative": "اِرْضَ",
           "active_participle": "رَاضٍ",
           "verbal_noun": "رِضْوَان"
         }
@@ -5393,7 +5393,7 @@
         "forms": {
           "past": "نَسِيَ",
           "present": "يَنْسَى",
-          "imperative": "انْسَ",
+          "imperative": "اِنْسَ",
           "active_participle": "نَاسٍ",
           "verbal_noun": "نِسْيَان"
         }
@@ -5427,7 +5427,7 @@
         "forms": {
           "past": "قَرَأَ",
           "present": "يَقْرَأُ",
-          "imperative": "اقْرَأْ",
+          "imperative": "اِقْرَأْ",
           "active_participle": "قَارِئ",
           "verbal_noun": "قِرَاءَة"
         }
@@ -5546,7 +5546,7 @@
         "forms": {
           "past": "أَتَى",
           "present": "يَأْتِي",
-          "imperative": "ائْتِ",
+          "imperative": "اِئْتِ",
           "active_participle": "آتٍ",
           "verbal_noun": "إِتْيَان"
         }
@@ -5582,7 +5582,7 @@
           "present": "يَسُوءُ",
           "imperative": "سُؤْ",
           "active_participle": "سَاوِئ",
-          "verbal_noun": "سُوء"
+          "verbal_noun": "سَوْء"
         }
       },
       {
@@ -5836,7 +5836,7 @@
           "past": "نَجَّى",
           "present": "يُنَجِّي",
           "imperative": "نَجِّ",
-          "active_participle": "مُنَجٍّ",
+          "active_participle": "مُنَجِّي",
           "verbal_noun": "تَنْجِيَة"
         }
       },
@@ -5853,7 +5853,7 @@
           "past": "وَلَّى",
           "present": "يُوَلِّي",
           "imperative": "وَلِّ",
-          "active_participle": "مُوَلٍّ",
+          "active_participle": "مُوَلِّي",
           "verbal_noun": "تَوْلِيَة"
         }
       },
@@ -6703,7 +6703,7 @@
           "past": "آتَى",
           "present": "يُؤْتِي",
           "imperative": "آتِ",
-          "active_participle": "مُؤْتٍ",
+          "active_participle": "مُؤْتِي",
           "verbal_noun": "إِيتَاء"
         }
       },
@@ -6720,7 +6720,7 @@
           "past": "آذَى",
           "present": "يُؤْذِي",
           "imperative": "آذِ",
-          "active_participle": "مُؤْذٍ",
+          "active_participle": "مُؤْذِي",
           "verbal_noun": "إِيذَاء"
         }
       },
@@ -6879,7 +6879,7 @@
       },
       {
         "id": 525,
-        "arabic": "اخْتَلَفَ",
+        "arabic": "اِخْتَلَفَ",
         "english": "to differ",
         "urdu": "اختلاف کرنا",
         "grammatical_info": "Form VIII اِفْتَعَلَ",
@@ -6887,16 +6887,16 @@
         "category": "verb-form-8",
         "page": 39,
         "forms": {
-          "past": "اخْتَلَفَ",
+          "past": "اِخْتَلَفَ",
           "present": "يَخْتَلِفُ",
-          "imperative": "اخْتَلِفْ",
+          "imperative": "اِخْتَلِفْ",
           "active_participle": "مُخْتَلِف",
-          "verbal_noun": "اخْتِلَاف"
+          "verbal_noun": "اِخْتِلَاف"
         }
       },
       {
         "id": 526,
-        "arabic": "اتَّبَعَ",
+        "arabic": "اِتَّبَعَ",
         "english": "to follow",
         "urdu": "پیروی کرنا",
         "grammatical_info": "Form VIII اِفْتَعَلَ",
@@ -6904,16 +6904,16 @@
         "category": "verb-form-8",
         "page": 39,
         "forms": {
-          "past": "اتَّبَعَ",
+          "past": "اِتَّبَعَ",
           "present": "يَتَّبِعُ",
-          "imperative": "اتَّبِعْ",
+          "imperative": "اِتَّبِعْ",
           "active_participle": "مُتَّبِع",
-          "verbal_noun": "اتِّبَاع"
+          "verbal_noun": "اِتِّبَاع"
         }
       },
       {
         "id": 527,
-        "arabic": "اتَّخَذَ",
+        "arabic": "اِتَّخَذَ",
         "english": "to take; to adopt",
         "urdu": "اختیار کرنا؛ بنا لینا",
         "grammatical_info": "Form VIII اِفْتَعَلَ",
@@ -6921,16 +6921,16 @@
         "category": "verb-form-8",
         "page": 39,
         "forms": {
-          "past": "اتَّخَذَ",
+          "past": "اِتَّخَذَ",
           "present": "يَتَّخِذُ",
-          "imperative": "اتَّخِذْ",
+          "imperative": "اِتَّخِذْ",
           "active_participle": "مُتَّخِذ",
-          "verbal_noun": "اتِّخَاذ"
+          "verbal_noun": "اِتِّخَاذ"
         }
       },
       {
         "id": 528,
-        "arabic": "اتَّقَى",
+        "arabic": "اِتَّقَى",
         "english": "to be on guard; to protect",
         "urdu": "ڈرنا؛ بچنا؛ پرہیزگاری اختیار کرنا",
         "grammatical_info": "Form VIII اِفْتَعَلَ",
@@ -6938,16 +6938,16 @@
         "category": "verb-form-8",
         "page": 39,
         "forms": {
-          "past": "اتَّقَى",
+          "past": "اِتَّقَى",
           "present": "يَتَّقِي",
-          "imperative": "اتَّقِ",
+          "imperative": "اِتَّقِ",
           "active_participle": "مُتَّقٍ",
-          "verbal_noun": "اتِّقَاء"
+          "verbal_noun": "اِتِّقَاء"
         }
       },
       {
         "id": 529,
-        "arabic": "افْتَرَى",
+        "arabic": "اِفْتَرَى",
         "english": "to fabricate a lie",
         "urdu": "جھوٹ گھڑنا؛ بہتان باندھنا",
         "grammatical_info": "Form VIII اِفْتَعَلَ",
@@ -6955,16 +6955,16 @@
         "category": "verb-form-8",
         "page": 39,
         "forms": {
-          "past": "افْتَرَى",
+          "past": "اِفْتَرَى",
           "present": "يَفْتَرِي",
-          "imperative": "افْتَرِ",
+          "imperative": "اِفْتَرِ",
           "active_participle": "مُفْتَرٍ",
-          "verbal_noun": "افْتِرَاء"
+          "verbal_noun": "اِفْتِرَاء"
         }
       },
       {
         "id": 530,
-        "arabic": "اهْتَدَى",
+        "arabic": "اِهْتَدَى",
         "english": "to find or to follow the right path",
         "urdu": "ہدایت پانا؛ راہ پانا",
         "grammatical_info": "Form VIII اِفْتَعَلَ",
@@ -6972,16 +6972,16 @@
         "category": "verb-form-8",
         "page": 39,
         "forms": {
-          "past": "اهْتَدَى",
+          "past": "اِهْتَدَى",
           "present": "يَهْتَدِي",
-          "imperative": "اهْتَدِ",
+          "imperative": "اِهْتَدِ",
           "active_participle": "مُهْتَدٍ",
-          "verbal_noun": "اهْتِدَاء"
+          "verbal_noun": "اِهْتِدَاء"
         }
       },
       {
         "id": 531,
-        "arabic": "ابْتَغَى",
+        "arabic": "اِبْتَغَى",
         "english": "to seek",
         "urdu": "چاہنا؛ طلب کرنا",
         "grammatical_info": "Form VIII اِفْتَعَلَ",
@@ -6989,16 +6989,16 @@
         "category": "verb-form-8",
         "page": 39,
         "forms": {
-          "past": "ابْتَغَى",
+          "past": "اِبْتَغَى",
           "present": "يَبْتَغِي",
-          "imperative": "ابْتَغِ",
+          "imperative": "اِبْتَغِ",
           "active_participle": "مُبْتَغٍ",
-          "verbal_noun": "ابْتِغَاء"
+          "verbal_noun": "اِبْتِغَاء"
         }
       },
       {
         "id": 532,
-        "arabic": "انْقَلَبَ",
+        "arabic": "اِنْقَلَبَ",
         "english": "to turn around; to return",
         "urdu": "پلٹنا؛ لوٹنا",
         "grammatical_info": "Form VII اِنْفَعَلَ",
@@ -7006,16 +7006,16 @@
         "category": "verb-form-7",
         "page": 39,
         "forms": {
-          "past": "انْقَلَبَ",
+          "past": "اِنْقَلَبَ",
           "present": "يَنْقَلِبُ",
-          "imperative": "انْقَلِبْ",
+          "imperative": "اِنْقَلِبْ",
           "active_participle": "مُنْقَلِب",
-          "verbal_noun": "انْقِلَاب"
+          "verbal_noun": "اِنْقِلَاب"
         }
       },
       {
         "id": 533,
-        "arabic": "انْتَهَى",
+        "arabic": "اِنْتَهَى",
         "english": "to refrain; to end",
         "urdu": "باز آنا؛ رک جانا",
         "grammatical_info": "Form VII اِنْفَعَلَ",
@@ -7023,16 +7023,16 @@
         "category": "verb-form-7",
         "page": 39,
         "forms": {
-          "past": "انْتَهَى",
+          "past": "اِنْتَهَى",
           "present": "يَنْتَهِي",
-          "imperative": "انْتَهِ",
+          "imperative": "اِنْتَهِ",
           "active_participle": "مُنْتَهٍ",
-          "verbal_noun": "انْتِهَاء"
+          "verbal_noun": "اِنْتِهَاء"
         }
       },
       {
         "id": 534,
-        "arabic": "اسْوَدَّ",
+        "arabic": "اِسْوَدَّ",
         "english": "to become black",
         "urdu": "سیاہ ہو جانا",
         "grammatical_info": "Form IX اِفْعَلَّ",
@@ -7040,16 +7040,16 @@
         "category": "verb-form-9",
         "page": 40,
         "forms": {
-          "past": "اسْوَدَّ",
+          "past": "اِسْوَدَّ",
           "present": "يَسْوَدُّ",
-          "imperative": "اسْوَدَّ",
+          "imperative": "اِسْوَدَّ",
           "active_participle": "مُسْوَدّ",
-          "verbal_noun": "اسْوِدَاد"
+          "verbal_noun": "اِسْوِدَاد"
         }
       },
       {
         "id": 535,
-        "arabic": "ابْيَضَّ",
+        "arabic": "اِبْيَضَّ",
         "english": "to become white",
         "urdu": "سفید ہو جانا",
         "grammatical_info": "Form IX اِفْعَلَّ",
@@ -7057,16 +7057,16 @@
         "category": "verb-form-9",
         "page": 40,
         "forms": {
-          "past": "ابْيَضَّ",
+          "past": "اِبْيَضَّ",
           "present": "يَبْيَضُّ",
-          "imperative": "ابْيَضَّ",
+          "imperative": "اِبْيَضَّ",
           "active_participle": "مُبْيَضّ",
-          "verbal_noun": "ابْيِضَاض"
+          "verbal_noun": "اِبْيِضَاض"
         }
       },
       {
         "id": 536,
-        "arabic": "اسْتَعْجَلَ",
+        "arabic": "اِسْتَعْجَلَ",
         "english": "to seek ss to hasten",
         "urdu": "جلدی چاہنا؛ جلدی مچانا",
         "grammatical_info": "Form X اِسْتَفْعَلَ",
@@ -7074,16 +7074,16 @@
         "category": "verb-form-10",
         "page": 40,
         "forms": {
-          "past": "اسْتَعْجَلَ",
+          "past": "اِسْتَعْجَلَ",
           "present": "يَسْتَعْجِلُ",
-          "imperative": "اسْتَعْجِلْ",
+          "imperative": "اِسْتَعْجِلْ",
           "active_participle": "مُسْتَعْجِل",
-          "verbal_noun": "اسْتِعْجَال"
+          "verbal_noun": "اِسْتِعْجَال"
         }
       },
       {
         "id": 537,
-        "arabic": "اسْتَغْفَرَ",
+        "arabic": "اِسْتَغْفَرَ",
         "english": "to ask forgiveness",
         "urdu": "مغفرت مانگنا",
         "grammatical_info": "Form X اِسْتَفْعَلَ",
@@ -7091,16 +7091,16 @@
         "category": "verb-form-10",
         "page": 40,
         "forms": {
-          "past": "اسْتَغْفَرَ",
+          "past": "اِسْتَغْفَرَ",
           "present": "يَسْتَغْفِرُ",
-          "imperative": "اسْتَغْفِرْ",
+          "imperative": "اِسْتَغْفِرْ",
           "active_participle": "مُسْتَغْفِر",
-          "verbal_noun": "اسْتِغْفَار"
+          "verbal_noun": "اِسْتِغْفَار"
         }
       },
       {
         "id": 538,
-        "arabic": "اسْتَكْبَرَ",
+        "arabic": "اِسْتَكْبَرَ",
         "english": "to act arrogantly",
         "urdu": "تکبر کرنا",
         "grammatical_info": "Form X اِسْتَفْعَلَ",
@@ -7108,16 +7108,16 @@
         "category": "verb-form-10",
         "page": 40,
         "forms": {
-          "past": "اسْتَكْبَرَ",
+          "past": "اِسْتَكْبَرَ",
           "present": "يَسْتَكْبِرُ",
-          "imperative": "اسْتَكْبِرْ",
+          "imperative": "اِسْتَكْبِرْ",
           "active_participle": "مُسْتَكْبِر",
-          "verbal_noun": "اسْتِكْبَار"
+          "verbal_noun": "اِسْتِكْبَار"
         }
       },
       {
         "id": 539,
-        "arabic": "اسْتَهْزَأَ",
+        "arabic": "اِسْتَهْزَأَ",
         "english": "to mock at",
         "urdu": "مذاق اڑانا",
         "grammatical_info": "Form X اِسْتَفْعَلَ",
@@ -7125,16 +7125,16 @@
         "category": "verb-form-10",
         "page": 40,
         "forms": {
-          "past": "اسْتَهْزَأَ",
+          "past": "اِسْتَهْزَأَ",
           "present": "يَسْتَهْزِئُ",
-          "imperative": "اسْتَهْزِئْ",
+          "imperative": "اِسْتَهْزِئْ",
           "active_participle": "مُسْتَهْزِئ",
-          "verbal_noun": "اسْتِهْزَاء"
+          "verbal_noun": "اِسْتِهْزَاء"
         }
       },
       {
         "id": 540,
-        "arabic": "اسْتَجَابَ",
+        "arabic": "اِسْتَجَابَ",
         "english": "to accept; to respond",
         "urdu": "قبول کرنا؛ جواب دینا",
         "grammatical_info": "Form X اِسْتَفْعَلَ",
@@ -7142,16 +7142,16 @@
         "category": "verb-form-10",
         "page": 40,
         "forms": {
-          "past": "اسْتَجَابَ",
+          "past": "اِسْتَجَابَ",
           "present": "يَسْتَجِيبُ",
-          "imperative": "اسْتَجِبْ",
+          "imperative": "اِسْتَجِبْ",
           "active_participle": "مُسْتَجِيب",
-          "verbal_noun": "اسْتِجَابَة"
+          "verbal_noun": "اِسْتِجَابَة"
         }
       },
       {
         "id": 541,
-        "arabic": "اسْتَطَاعَ",
+        "arabic": "اِسْتَطَاعَ",
         "english": "to be able to",
         "urdu": "استطاعت رکھنا؛ قابل ہونا",
         "grammatical_info": "Form X اِسْتَفْعَلَ",
@@ -7159,16 +7159,16 @@
         "category": "verb-form-10",
         "page": 40,
         "forms": {
-          "past": "اسْتَطَاعَ",
+          "past": "اِسْتَطَاعَ",
           "present": "يَسْتَطِيعُ",
-          "imperative": "اسْتَطِعْ",
+          "imperative": "اِسْتَطِعْ",
           "active_participle": "مُسْتَطِيع",
-          "verbal_noun": "اسْتِطَاعَة"
+          "verbal_noun": "اِسْتِطَاعَة"
         }
       },
       {
         "id": 542,
-        "arabic": "اسْتَقَامَ",
+        "arabic": "اِسْتَقَامَ",
         "english": "to be straight; to act straight",
         "urdu": "سیدھا رہنا؛ استقامت اختیار کرنا",
         "grammatical_info": "Form X اِسْتَفْعَلَ",
@@ -7176,11 +7176,11 @@
         "category": "verb-form-10",
         "page": 40,
         "forms": {
-          "past": "اسْتَقَامَ",
+          "past": "اِسْتَقَامَ",
           "present": "يَسْتَقِيمُ",
-          "imperative": "اسْتَقِمْ",
+          "imperative": "اِسْتَقِمْ",
           "active_participle": "مُسْتَقِيم",
-          "verbal_noun": "اسْتِقَامَة"
+          "verbal_noun": "اِسْتِقَامَة"
         }
       },
       {

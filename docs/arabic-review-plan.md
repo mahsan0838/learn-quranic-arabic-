@@ -82,7 +82,41 @@ Run the Phase 3 checks in CI and tests; add a display test for mixed Arabic entr
 - 101 of 206 verbs passed a full pattern check on all their forms. The other 105 (weak letter, hamza or doubled root) got the lighter checks only.
 - **Limits:** the rules catch impossible or off-pattern writing. They can't catch a wrong but valid vowel on a noun or particle (e.g. كَتَاب for كِتَاب), on the 364 non-verb rows or the weak verbs. Phase 4 (eye check against the PDF) remains the main safeguard there; Phase 6 (Corpus cross-check) adds a second one.
 
-### Findings to carry into Phase 4
+### Phase 4: done (2026-12-11)
 
-- p. 9, id 29: PDF prints `...يْ (نِي)` (sukun on ي); transcription has `...ي (نِي)`.
-- p. 14, id 159: PDF prints `آخَر (أُخْرَى)` with `(fg`; transcription's note column is empty (the aside is classified feminine via `ASIDE_KIND_BY_WORD` meanwhile).
+Every row on pp. 8-41 (570 entries, 206 verbs × 5 forms, frequencies, notes, English) compared with 330-dpi crops of the PDF, zooming to ~800 dpi where a mark was unclear.
+
+**Rule used:** fix substantive differences only: a different vowel, a missing or extra letter, a mark that changes the reading (the helping vowel of an imperative, a word's fixed final vowel), wrong notes, frequencies or meanings. Print style is not copied: the PDF's sukun on long vowels (`دُوْنَ`, `دِيْن`, `تَبْدِيْل`), fatha beside the superscript alif (`هَٰذَا`), and missing final marks are applied inconsistently in the book, and the transcription keeps one consistent standard style.
+
+**Result:** no wrong letters, frequencies or meanings found. 75 edits on 74 lines (73 entries):
+
+| Where | Change |
+| --- | --- |
+| p. 11 | `بِئْس` → `بِئْسَ`, `قَبْل` → `قَبْلَ` (final fatha printed; the earlier proofread had misread both), `(مِن+مَنْ)` → `(مِنْ+مَنْ)` |
+| p. 13 | `لَكِنَّ (لَكِنْ)` → `لٰكِنَّ (لٰكِنْ)` (superscript alif: long ā) |
+| p. 14 | `آخَر (أُخْرَى)`: note `fg` added (printed, was missing) |
+| p. 20 | `أَبَت` → `أَبَتِ` |
+| p. 26 | `حَسِبَ`: verbal noun `حِسْب` → `حَسْب` (wrong vowel); `check` mark resolved |
+| p. 31 | `سَاءَ`: verbal noun `سُوء` → `سَوْء` (as printed) |
+| pp. 33, 37 | participles printed with final ي: `مُنَجِّي`, `مُوَلِّي`, `مُؤْتِي`, `مُؤْذِي` (were `مُنَجٍّ`, `مُوَلٍّ`, `مُؤْتٍ`, `مُؤْذٍ`) |
+| pp. 22-40 | helping alif voweled as printed: kasra on the imperative of Form I (`اِفْعَلْ`, `اِضْرِبْ`, `اِسْمَعْ`, `اِقْرَأْ`...; نصر verbs already had damma), and on every alif-initial form of Forms VII-X (`اِخْتَلَفَ`, `اِخْتَلِفْ`, `اِخْتِلَاف`, `اِسْتَغْفَرَ`...) - 62 rows |
+
+`بَصُرَ يَبْصُرُ اُبْصُرْ` (p. 26) confirmed as printed; `check_arabic.py` now records it as checked (`CONFIRMED`), so `--strict` passes with 0 errors and 0 warnings.
+
+**Book typos or oddities, left as they are pending decision 1** (our row keeps the form shown):
+
+| Row | PDF prints | Standard form | Our row |
+| --- | --- | --- | --- |
+| نَظَرَ verbal noun (p. 24) | `نَظَرَ` | `نَظَر` | `نَظَر` |
+| كَذَبَ verbal noun (p. 25) | `كَذِبَ` | `كَذِب` | `كَذِب` |
+| غَرَّ imperative (p. 27) | `اِغْرُرْ` | `اُغْرُرْ` | `اغْرُرْ` (bare) |
+| وَدَّ imperative (p. 27) | `اَوْدَدْ` | `اِيدَدْ` | `اَوْدَدْ` (as printed) |
+| وَسِعَ (p. 28) | `يَوْسَعُ ; اِيْسَعْ` | `يَسَعُ ; سَعْ` | as printed |
+| وَضَعَ verbal noun (p. 28) | `وُضْع` | `وَضْع` | as printed |
+| خَافَ imperative (p. 29) | `خِفْ` | `خَفْ` | `خَفْ` |
+| كَادَ يَكَادُ imperative (p. 29) | `كِدْ` | `كَدْ` | `كَدْ` |
+| خَشِيَ verbal noun (p. 30) | `خَشِيَّة` (looks like) | `خَشْيَة` | `خَشْيَة` |
+
+Meaning notes for Phase 7 (as printed, not changed): `هُمْ` = "them" (p. 9; "they"), `أَوْلَى` = "nearer, closer; woe" (p. 15), `عَفَا` = "abound" (p. 41).
+
+Not yet covered: the verb tables on pp. 42-45 (`conjugation.json`) - Phase 5.

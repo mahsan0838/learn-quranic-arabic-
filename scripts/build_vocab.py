@@ -42,7 +42,7 @@ ASIDE_KIND_BY_WORD = {
     "آخَر": "feminine",     # p. 14 prints (fg
     "مَكَان": "variant",    # p. 21 مَكَان (مَكَانَة)
     "أَخ": "variant",       # p. 20 case forms أَخُو، أَخَا، أَخِي
-    "لَكِنَّ": "variant",   # p. 13 lighter form لَكِنْ
+    "لٰكِنَّ": "variant",   # p. 13 lighter form لٰكِنْ
     "...ي": "variant",      # p. 9 ...ي (نِي)
 }
 # Notes that only describe the bracketed form; they move to the aside instead of

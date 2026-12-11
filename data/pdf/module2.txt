@@ -15,7 +15,7 @@
 وَكِيل | one who takes care of a thing for another | | 24 | attributes
 أَوَّل (أُولَى) | first | fg | 82 | attributes
 آخِر (آخِرَة) | last | fg | 40 | attributes
-آخَر (أُخْرَى) | [other] | | 65 | attributes
+آخَر (أُخْرَى) | [other] | fg | 65 | attributes
 أَمِين | trustworthy | | 14 | attributes
 بَصِير | one who sees clearly | | 53 | attributes
 بَعِيد | far | | 25 | attributes

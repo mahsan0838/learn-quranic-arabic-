@@ -41,11 +41,13 @@ Frequencies are the counts printed in the PDF; module 1 pages print none, so `fr
 
 ## Proofreading log
 
-All pages 8-41 were re-read against 190-dpi renders of the PDF. Corrections made: pausal forms matched to the PDF on pp. 10-11 (e.g. فَوْق, بَعْد, قَبْل), `غَيْر`, `ذَات`, `بِئْس`, `عَلِيّ`, `حَيَّ`, `بَصُرَ يَبْصُرُ اُبْصُرْ`, `وَسِعَ يَوْسَعُ اِيْسَعْ` (as printed), imperatives `اُتْلُ/اُدْعُ/اُعْفُ`, `اِئْبَ`, `رَأْي`, `جَاءٍ`, `أَتْمِمْ`, `أَحْبِبْ`. The proofreader was the same model that transcribed, so a human pass is still advised. Rows carrying `check` in the note column (e.g. `حَسِبَ`) were ambiguous in the scan.
+All pages 8-41 were re-read against 190-dpi renders of the PDF. Corrections made: pausal forms matched to the PDF on pp. 10-11 (e.g. فَوْق, بَعْد, قَبْل), `غَيْر`, `ذَات`, `بِئْس`, `عَلِيّ`, `حَيَّ`, `بَصُرَ يَبْصُرُ اُبْصُرْ`, `وَسِعَ يَوْسَعُ اِيْسَعْ` (as printed), imperatives `اُتْلُ/اُدْعُ/اُعْفُ`, `اِئْبَ`, `رَأْي`, `جَاءٍ`, `أَتْمِمْ`, `أَحْبِبْ`. The proofreader was the same model that transcribed, so a human pass is still advised. Rows carrying `check` in the note column (e.g. `حَسِبَ`) were ambiguous in the scan (all resolved in the second pass below).
+
+Second full pass (2026-12-11, pp. 8-41, every row against 330-dpi crops): no wrong letters, frequencies or meanings; 73 entries corrected (wrong vowel in `حَسْب`, final fatha in `بِئْسَ`/`قَبْلَ`, missing `fg` on `آخَر`, voweled helping alif on imperatives and Forms VII-X, and a few printed spellings). Details, the rule used, and the book's own typos are in `docs/arabic-review-plan.md` (Phase 4).
 
 ## Known gaps / to verify
 
-- The Arabic and its diacritics were typed from images by a model, not copy-pasted. **Proofread every page against the PDF.** Rows marked `check` in the `note` column were unclear in the scan.
+- The Arabic and its diacritics were typed from images by a model, not copy-pasted, and both proofreading passes were also done by a model. A human, Arabic-literate check of the rows listed in `docs/arabic-review-plan.md` is still advised.
 - Verbs in the PDF are listed under their root, so some words (e.g. `جَاءَ`) appear more than once with different meanings; this is faithful to the PDF.
 
 ## Verb tables

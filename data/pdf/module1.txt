@@ -87,13 +87,13 @@
 آل | family, relatives, people | | | miscellaneous
 أَلَا | lo!; do not?, will not? | | | miscellaneous
 نِعْمَ | what an excellent... | | | miscellaneous
-بِئْس | what an evil... | | | miscellaneous
+بِئْسَ | what an evil... | | | miscellaneous
 بِئْسَمَا | evil is that which | | | miscellaneous
 مِثْل | something similar | | | miscellaneous
 مَثَل (أَمْثَال) | similitude | | | miscellaneous
-مِمَّنْ (مِن+مَنْ) | than the one who; from those who | | | miscellaneous
+مِمَّنْ (مِنْ+مَنْ) | than the one who; from those who | | | miscellaneous
 ## 11 | When?
-قَبْل | before | | | time
+قَبْلَ | before | | | time
 بَعْد | after | | | time
 حِين | time, period; at the time of | | | time
 إِذْ | when | for past | | time
@@ -148,7 +148,7 @@
 إِنَّ | verily, truly | | | inna-and-sisters
 أَنَّ | that | | | inna-and-sisters
 كَأَنَّ | as if | | | inna-and-sisters
-لَكِنَّ (لَكِنْ) | but, however | | | inna-and-sisters
+لٰكِنَّ (لٰكِنْ) | but, however | | | inna-and-sisters
 لَعَلَّ | perhaps, may be | | | inna-and-sisters
 أَنْ | that | | | inna-and-sisters
 إِنْ | if | | | inna-and-sisters

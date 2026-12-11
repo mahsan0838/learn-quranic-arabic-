@@ -141,6 +141,11 @@ DERIVED = {  # category: (positions of the root letters in the bare past, templa
     "verb-form-10": ((3, 4, 5), ("اسْتَ1ْ2َ3َ", "يَسْتَ1ْ2ِ3ُ", "اسْتَ1ْ2ِ3ْ", "مُسْتَ1ْ2ِ3", "اسْتِ1ْ2َا3")),
 }
 PRESENT_YU = {"verb-form-2", "verb-form-3", "verb-form-4"}  # present starts يُ, not يَ
+# Verbs that break their group's pattern in the PDF itself, confirmed by eye (Phase 4).
+# Their pattern warnings become notes.
+CONFIRMED = {
+    "بَصُرَ": "p. 26 prints بَصُرَ يَبْصُرُ اُبْصُرْ (a فَعُلَ verb) under سمع يسمع",
+}
 
 
 def norm(s):
@@ -203,7 +208,10 @@ def check_verb(entry):
             if template and actual:
                 want = fill(template, root)
                 if norm(actual) != norm(want):
-                    flags.append(("warn", f"{label.replace('_', ' ')} {actual}, pattern gives {want}"))
+                    level = "info" if past in CONFIRMED else "warn"
+                    flags.append((level, f"{label.replace('_', ' ')} {actual}, pattern gives {want}"))
+        if past in CONFIRMED:
+            flags.append(("info", f"checked against the PDF: {CONFIRMED[past]}"))
         if cat in FORM_I:  # Form I verbal nouns vary, but keep the root letters in order
             letters = iter(strip(_noun))
             if not all(r in letters for r in root):

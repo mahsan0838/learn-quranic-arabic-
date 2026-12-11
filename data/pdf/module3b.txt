@@ -37,16 +37,16 @@
 زَادَ ; يَزِيدُ ; زِدْ ; زَائِد ; زِيَادَة | to increase | | 51 | verb-hollow
 ## 31 | Anyone of the 3 letters of the root is hamzah (مَهْمُوز)
 سَأَلَ ; يَسْأَلُ ; سَلْ ; سَائِل ; سُؤَال | to ask | | 119 | verb-hamzated
-قَرَأَ ; يَقْرَأُ ; اقْرَأْ ; قَارِئ ; قِرَاءَة | to read; to recite | | 17 | verb-hamzated
+قَرَأَ ; يَقْرَأُ ; اِقْرَأْ ; قَارِئ ; قِرَاءَة | to read; to recite | | 17 | verb-hamzated
 أَخَذَ ; يَأْخُذُ ; خُذْ ; آخِذ ; أَخْذ | to take; to catch | | 142 | verb-hamzated
 أَكَلَ ; يَأْكُلُ ; كُلْ ; آكِل ; أَكْل | to eat | | 101 | verb-hamzated
 أَمَرَ ; يَأْمُرُ ; مُرْ ; آمِر ; أَمْر | to command | | 232 | verb-hamzated
 أَمِنَ ; يَأْمَنُ ; ائْمَنْ ; آمِن ; أَمْن | to be safe; to feel safe; to trust | | 25 | verb-hamzated
 أَبَى ; يَأْبَى ; اِئْبَ ; آبٍ ; إِبَاء | to refuse | | 13 | verb-hamzated
 رَأَى ; يَرَى ; رَ ; رَاءٍ ; رَأْي | to see | | 269 | verb-hamzated
-أَتَى ; يَأْتِي ; ائْتِ ; آتٍ ; إِتْيَان | to come | | 263 | verb-hamzated
+أَتَى ; يَأْتِي ; اِئْتِ ; آتٍ ; إِتْيَان | to come | | 263 | verb-hamzated
 شَاءَ ; يَشَاءُ ; شَأْ ; شَاءٍ ; مَشِيئَة | to will, to wish | | 277 | verb-hamzated
-سَاءَ ; يَسُوءُ ; سُؤْ ; سَاوِئ ; سُوء | to be evil | | 39 | verb-hamzated
+سَاءَ ; يَسُوءُ ; سُؤْ ; سَاوِئ ; سَوْء | to be evil | | 39 | verb-hamzated
 جَاءَ ; يَجِيءُ ; جِئْ ; جَاءٍ ; مَجِيء | to come | | 236 | verb-hamzated
 ## 32 | فعل ثلاثي مزيد فيه فَعَّلَ (Form II)
 بَدَّلَ ; يُبَدِّلُ ; بَدِّلْ ; مُبَدِّل ; تَبْدِيل | to change | | 33 | verb-form-2

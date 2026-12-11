@@ -27,7 +27,7 @@
 فَرِيق | party, group | | 33 | blessings
 ## 20 | Relatives
 أُمّ (أُمَّهَات) | mother | pl | 35 | relatives
-أَب، أَبَت (آبَاء) | father | pl | 117 | relatives
+أَب، أَبَتِ (آبَاء) | father | pl | 117 | relatives
 زَوْج (أَزْوَاج) | wife; husband | pl | 76 | relatives
 رَجُل (رِجَال) | man | pl | 57 | relatives
 اِمْرَأَة (نِسَاء) | woman | pl | 83 | relatives
