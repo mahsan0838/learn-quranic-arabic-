@@ -18,11 +18,16 @@ The PDF prints a second form in brackets after many words: `أُنْثَى (إِ
 
 `python scripts/make_review.py` renders the PDF pages to `source/pages/` (300 dpi) and writes `source/review.html`: each PDF page next to the rows transcribed from it, with `file.txt:line` for every row. Local only (git-ignored, like the PDF). Needs PyMuPDF and `web/node_modules`.
 
+## Automatic Arabic checks
+
+`python scripts/check_arabic.py` flags rows that look like typing slips or break their verb group's pattern (ranked error / warn / info) and writes `source/flags.json`; re-run `make_review.py` afterwards to see the flags on the review page. `python -m unittest scripts/test_check_arabic.py` confirms the checks still catch planted slips. A flag is a pointer, not a verdict: the PDF decides.
+
 ## Edit a word
 
 1. Fix the row in `data/pdf/*.txt` (`arabic | english | note | frequency | category`; verb rows use `past ; present ; imperative ; participle ; verbal noun`).
 2. `python scripts/build_vocab.py`
 3. `python scripts/validate_vocab.py web/src/data/vocab.json`
+4. `python scripts/check_arabic.py`
 
 ## Coverage
 

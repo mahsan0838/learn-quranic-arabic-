@@ -74,6 +74,14 @@ Run the Phase 3 checks in CI and tests; add a display test for mixed Arabic entr
 - App: `components/Aside.tsx` shows it small under the word in Library tiles, word detail, Study cards and the Arabic→meaning quiz prompt. Meaning→Arabic options show the word only. Library search also matches the bracketed form.
 - Checked: ids, English, Urdu, pages, frequencies and verb forms identical to before; `word (aside)` rebuilds every original string. New `tests/data.test.js`. Build, 18 tests, lint pass. Library tiles, word detail and quiz prompt checked in the built app (headless Edge).
 
+### Phase 3: done (2026-12-11)
+
+- `scripts/check_arabic.py` checks every Arabic string (headwords, bracketed forms, verb forms, verb tables): stray characters, impossible mark combinations, ة/ى mid-word, hamza seats (أِ, إَ), kasra/damma before ا, kasra before final ى, missing shadda on a sun letter after ال, tanween mid-word. Verbs: present prefix (يَ / يُ), مُ participles, final marks, and full pattern templates per group (Form I by bab; Forms II-X). Writes `source/flags.json`, which `make_review.py` shows on the review page. `--strict` exits 1 on any error (for CI in Phase 8).
+- `scripts/test_check_arabic.py`: 17 planted slips all caught; correct words and verbs pass.
+- **Result:** 0 errors. 1 warning: `بَصُرَ يَبْصُرُ اُبْصُرْ` (p. 26) doesn't follow سمع يسمع, the group it's filed under; the earlier proofread says it matches the PDF, so Phase 4 confirms. 9 notes: pausal vs full forms in phrases (expected), plus the two rows already marked `check` (`حَسِبَ`) and `as printed` (`وَسِعَ`).
+- 101 of 206 verbs passed a full pattern check on all their forms. The other 105 (weak letter, hamza or doubled root) got the lighter checks only.
+- **Limits:** the rules catch impossible or off-pattern writing. They can't catch a wrong but valid vowel on a noun or particle (e.g. كَتَاب for كِتَاب), on the 364 non-verb rows or the weak verbs. Phase 4 (eye check against the PDF) remains the main safeguard there; Phase 6 (Corpus cross-check) adds a second one.
+
 ### Findings to carry into Phase 4
 
 - p. 9, id 29: PDF prints `...يْ (نِي)` (sukun on ي); transcription has `...ي (نِي)`.
