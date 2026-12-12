@@ -33,7 +33,7 @@ their | ان کا (مذکر)
 your | تمہارا (مذکر)
 your | تم سب کا (مذکر)
 my | میرا
-us | ہمیں، ہمارا
+our; us | ہمارا؛ ہمیں
 her | اس کا (مؤنث)
 their | ان کا (مؤنث)
 your | تمہارا (مؤنث)
@@ -41,7 +41,7 @@ their | ان کا (جمعِ مکسر)
 their | ان دونوں کا
 your | تم دونوں کا
 he | وہ (مذکر)
-them | وہ سب (مذکر)
+they | وہ سب (مذکر)
 you | تم (مذکر)
 you all | تم سب (مذکر)
 I | میں
@@ -578,7 +578,7 @@ to accept; to respond | قبول کرنا؛ جواب دینا
 to be able to | استطاعت رکھنا؛ قابل ہونا
 to be straight; to act straight | سیدھا رہنا؛ استقامت اختیار کرنا
 ## 41
-stroke | مارا
+struck | مارا
 went forth; strove | نکلا؛ کوشش کی
 mentioned | بیان کیا
 struck upon; overshadowed | چھا گیا؛ مسلط ہوا
@@ -596,7 +596,7 @@ took away | لے گیا
 went away | چلا گیا
 was contented | راضی ہوا
 pleased with | راضی ہوا
-abound | بہت ہوئے
+abounded; grew in number | بہت ہو گئے؛ تعداد میں بڑھے
 forgave | معاف کیا
 decreed; fulfilled | فیصلہ کیا؛ پورا کیا
 judged | فیصلہ کیا

@@ -29,6 +29,17 @@ MODULES = {
         "description": "The most frequent Qur'anic verbs with their past, present, imperative, participle and verbal noun."},
 }
 VERB_FORM_LABELS = ["past", "present", "imperative", "active_participle", "verbal_noun"]
+PRINTED_KEYS = VERB_FORM_LABELS + ["english"]
+
+# The booklet abbreviates "someone"/"something" as ss, sb and st ("to make ss enter"). The app
+# shows them written out; the .txt files and urdu.txt keep the booklet's text.
+ABBREVIATIONS = [(r"\b(ss|sb)\b", "someone"), (r"\bst\b", "something")]
+
+
+def expand(english):
+    for pattern, full in ABBREVIATIONS:
+        english = re.sub(pattern, full, english)
+    return english
 
 # The PDF prints a second form in brackets after many words: "أُنْثَى (إِنَاث)". The build
 # splits it off as `aside` = {kind, text} so the app can show the word large and the
@@ -96,15 +107,17 @@ def parse():
                 arabic, english, note, freq, category = cols
                 # "printed: imperative=خِفْ, present=..." marks a likely misprint in the booklet:
                 # the row holds the standard form, the booklet's form is kept for reference.
+                # A real note may come first: "mg; printed: english=them".
                 printed = None
-                if note.startswith("printed:"):
+                if "printed:" in note:
+                    note, _, spec = note.partition("printed:")
+                    note = note.strip(" ;")
                     printed = {}
-                    for part in note[len("printed:"):].split(","):
+                    for part in spec.split(","):
                         key, _, value = part.strip().partition("=")
-                        if key not in VERB_FORM_LABELS or not value:
-                            sys.exit(f"{path}:{lineno}: 'printed:' needs form=text with a form from {VERB_FORM_LABELS}")
+                        if key not in PRINTED_KEYS or not value:
+                            sys.exit(f"{path}:{lineno}: 'printed:' needs key=text with a key from {PRINTED_KEYS}")
                         printed[key] = value.strip()
-                    note = ""
                 entry = {
                     "page": page,
                     "section": section,
@@ -195,7 +208,7 @@ def main():
             word = {
                 "id": next_id,
                 "arabic": e["arabic"],
-                "english": e["english"],
+                "english": expand(e["english"]),
                 "urdu": e["urdu"],
                 "grammatical_info": grammatical_info(e),
                 "frequency": e["frequency"],

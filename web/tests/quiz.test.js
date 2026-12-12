@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { buildQuiz, weakWords } from '../src/lib/quiz.ts';
+import { buildQuiz, senses, weakWords } from '../src/lib/quiz.ts';
 
 const vocab = JSON.parse(readFileSync(new URL('../src/data/vocab.json', import.meta.url), 'utf8'));
 const ALL = ['module_1', 'module_2', 'module_3'].flatMap((k) => vocab[k].words);
@@ -25,6 +25,30 @@ for (const direction of ['toMeaning', 'toArabic']) {
     }
   });
 }
+
+for (const direction of ['toMeaning', 'toArabic']) {
+  test(`every word, ${direction}: no wrong option shares a sense with the answer`, () => {
+    const label = (w) => (direction === 'toArabic' ? w.arabic : w.english);
+    for (const word of ALL) {
+      const [q] = buildQuiz([word], 1, 4, { direction, pool: ALL });
+      assert.equal(q.options.length, 4, `${word.english}: not enough distinct options`);
+      const mine = senses(word.english);
+      for (const o of q.options.filter((o) => o !== q.answer)) {
+        const owners = ALL.filter((w) => label(w) === o);
+        for (const w of owners) {
+          const shared = senses(w.english).filter((s) => mine.includes(s));
+          assert.deepEqual(shared, [], `"${word.english}" offered "${o}" (${w.english}), sharing ${shared}`);
+        }
+      }
+    }
+  });
+}
+
+test('senses splits a gloss and ignores notes and punctuation', () => {
+  assert.deepEqual(senses('when?, the time when'), ['when', 'the time when']);
+  assert.deepEqual(senses('good (deed)'), ['good']);
+  assert.deepEqual(senses('to see; to watch'), ['to see', 'to watch']);
+});
 
 test('questions are drawn from the given scope only', () => {
   const m2 = vocab.module_2.words;

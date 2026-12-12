@@ -33,7 +33,7 @@
 ...كَ | your | mg | | pronoun-suffixes
 ...كُمْ | your | mg | | pronoun-suffixes
 ...ي (نِي) | my | me | | pronoun-suffixes
-...نَا | us | mg/fg | | pronoun-suffixes
+...نَا | our; us | mg/fg; printed: english=us | | pronoun-suffixes
 ...هَا | her | fg | | pronoun-suffixes
 ...هُنَّ | their | fg | | pronoun-suffixes
 ...كِ | your | fg | | pronoun-suffixes
@@ -42,7 +42,7 @@
 ...كُمَا | your | dl | | pronoun-suffixes
 ## 9 | Who?
 هُوَ | he | mg | | pronouns
-هُمْ | them | mg | | pronouns
+هُمْ | they | mg; printed: english=them | | pronouns
 أَنْتَ | you | mg | | pronouns
 أَنْتُمْ | you all | mg | | pronouns
 أَنَا | I | mg/fg | | pronouns

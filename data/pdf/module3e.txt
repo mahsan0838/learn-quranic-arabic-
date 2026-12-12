@@ -1,6 +1,6 @@
 # Transcribed from source/80_percent.pdf (page 41). Plain entries (no frequency printed).
 ## 41 | Prepositions that come with the verb and may change the meanings (فعل + صلة الفعل)
-ضَرَبَ | stroke | | | verb-with-preposition
+ضَرَبَ | struck | printed: english=stroke | | verb-with-preposition
 ضَرَبَ فِي | went forth; strove | | | verb-with-preposition
 ضَرَبَ لِ | mentioned | | | verb-with-preposition
 ضَرَبَ عَلَى | struck upon; overshadowed | | | verb-with-preposition
@@ -18,7 +18,7 @@
 ذَهَبَ عَنْ | went away | | | verb-with-preposition
 رَضِيَ | was contented | | | verb-with-preposition
 رَضِيَ عَنْ | pleased with | | | verb-with-preposition
-عَفَا | abound | | | verb-with-preposition
+عَفَا | abounded; grew in number | printed: english=abound | | verb-with-preposition
 عَفَا عَنْ | forgave | | | verb-with-preposition
 قَضَى | decreed; fulfilled | | | verb-with-preposition
 قَضَى بَيْنَ | judged | | | verb-with-preposition

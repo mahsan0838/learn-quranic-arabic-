@@ -12,7 +12,11 @@ data/pdf/conjugation.json     sample verb tables from pp. 42-45 (copied to web/s
 
 ## Booklet misprints
 
-Where the booklet prints a verb form that is a likely misprint, the row holds the standard form and the note column records the printed one: `printed: imperative=خِفْ` (several: `printed: present=يَوْسَعُ, imperative=اِيْسَعْ`; keys are the verb form names). The build turns it into `printed` in vocab.json and the word detail shows it small under the form. The list is in `docs/arabic-review-plan.md` (Phase 4).
+Where the booklet prints a verb form that is a likely misprint, the row holds the standard form and the note column records the printed one: `printed: imperative=خِفْ` (several: `printed: present=يَوْسَعُ, imperative=اِيْسَعْ`; keys are the verb form names, or `english` for the gloss, after any real note: `mg; printed: english=them`). The build turns it into `printed` in vocab.json and the word detail shows it small under the form. The list is in `docs/arabic-review-plan.md` (Phase 4).
+
+## Abbreviations
+
+The booklet writes "ss"/"sb" for someone and "st" for something; `build_vocab.py` writes them out in vocab.json (`ABBREVIATIONS`). The `.txt` files and `urdu.txt` keep the booklet's text.
 
 ## Bracketed forms
 

@@ -140,6 +140,11 @@ function WordDetail({ word }: { word: Word }) {
       </p>
       <Aside aside={word.aside} className="detail-aside" />
       <h3 className="display detail-meaning">{word.english}</h3>
+      {word.printed?.english && (
+        <p className="detail-printed" title="The booklet prints this meaning differently; the corrected meaning is shown above.">
+          booklet: “{word.printed.english}”
+        </p>
+      )}
       {HAS_URDU && word.urdu && language === 'urdu' && (
         <p className="urdu" lang="ur" dir="rtl">
           {word.urdu}

@@ -312,12 +312,15 @@
       {
         "id": 30,
         "arabic": "...نَا",
-        "english": "us",
-        "urdu": "ہمیں، ہمارا",
+        "english": "our; us",
+        "urdu": "ہمارا؛ ہمیں",
         "grammatical_info": "Whose? · mg/fg",
         "frequency": null,
         "category": "pronoun-suffixes",
-        "page": 9
+        "page": 9,
+        "printed": {
+          "english": "us"
+        }
       },
       {
         "id": 31,
@@ -392,12 +395,15 @@
       {
         "id": 38,
         "arabic": "هُمْ",
-        "english": "them",
+        "english": "they",
         "urdu": "وہ سب (مذکر)",
         "grammatical_info": "Who? · mg",
         "frequency": null,
         "category": "pronouns",
-        "page": 9
+        "page": 9,
+        "printed": {
+          "english": "them"
+        }
       },
       {
         "id": 39,
@@ -1318,7 +1324,7 @@
       {
         "id": 127,
         "arabic": "لِ، لْ",
-        "english": "let sb do (imperative)",
+        "english": "let someone do (imperative)",
         "urdu": "چاہیے کہ کرے",
         "grammatical_info": "Prefix for verb,...",
         "frequency": null,
@@ -5684,7 +5690,7 @@
       {
         "id": 453,
         "arabic": "زَيَّنَ",
-        "english": "to adorn/make st seem fair",
+        "english": "to adorn/make something seem fair",
         "urdu": "خوبصورت بنانا؛ مزین کرنا",
         "grammatical_info": "فعل ثلاثي مزيد فيه فَعَّلَ (Form II)",
         "frequency": 26,
@@ -5735,7 +5741,7 @@
       {
         "id": 456,
         "arabic": "صَدَّقَ",
-        "english": "to pronounce ss to be true",
+        "english": "to pronounce someone to be true",
         "urdu": "سچا قرار دینا؛ تصدیق کرنا",
         "grammatical_info": "فعل ثلاثي مزيد فيه فَعَّلَ (Form II)",
         "frequency": 31,
@@ -5803,7 +5809,7 @@
       {
         "id": 460,
         "arabic": "كَذَّبَ",
-        "english": "to accuse ss of falsehood",
+        "english": "to accuse someone of falsehood",
         "urdu": "جھٹلانا",
         "grammatical_info": "فعل ثلاثي مزيد فيه فَعَّلَ (Form II)",
         "frequency": 198,
@@ -6024,7 +6030,7 @@
       {
         "id": 473,
         "arabic": "أَدْخَلَ",
-        "english": "to make ss enter",
+        "english": "to make someone enter",
         "urdu": "داخل کرنا",
         "grammatical_info": "Form IV أَفْعَلَ",
         "frequency": 45,
@@ -6228,7 +6234,7 @@
       {
         "id": 485,
         "arabic": "أَنْبَتَ",
-        "english": "to make st grow; to cause to grow",
+        "english": "to make something grow; to cause to grow",
         "urdu": "اگانا",
         "grammatical_info": "Form IV أَفْعَلَ (continued)",
         "frequency": 16,
@@ -6279,7 +6285,7 @@
       {
         "id": 488,
         "arabic": "أَنْشَأَ",
-        "english": "to produce/create; to make st grow",
+        "english": "to produce/create; to make something grow",
         "urdu": "پیدا کرنا؛ اٹھانا",
         "grammatical_info": "Form IV أَفْعَلَ (continued)",
         "frequency": 22,
@@ -6449,7 +6455,7 @@
       {
         "id": 498,
         "arabic": "أَعَدَّ",
-        "english": "to prepare; to make st ready",
+        "english": "to prepare; to make something ready",
         "urdu": "تیار کرنا",
         "grammatical_info": "Form IV أَفْعَلَ (continued)",
         "frequency": 20,
@@ -6466,7 +6472,7 @@
       {
         "id": 499,
         "arabic": "أَذَاقَ",
-        "english": "to make sb taste",
+        "english": "to make someone taste",
         "urdu": "چکھانا",
         "grammatical_info": "Form IV أَفْعَلَ (continued)",
         "frequency": 22,
@@ -6857,7 +6863,7 @@
       {
         "id": 522,
         "arabic": "تَوَفَّى",
-        "english": "to make sb die; to receive in full",
+        "english": "to make someone die; to receive in full",
         "urdu": "وفات دینا؛ پورا پورا لینا",
         "grammatical_info": "Form V تَفَعَّلَ",
         "frequency": 25,
@@ -7095,7 +7101,7 @@
       {
         "id": 536,
         "arabic": "اِسْتَعْجَلَ",
-        "english": "to seek ss to hasten",
+        "english": "to seek someone to hasten",
         "urdu": "جلدی چاہنا؛ جلدی مچانا",
         "grammatical_info": "Form X اِسْتَفْعَلَ",
         "frequency": 20,
@@ -7214,12 +7220,15 @@
       {
         "id": 543,
         "arabic": "ضَرَبَ",
-        "english": "stroke",
+        "english": "struck",
         "urdu": "مارا",
         "grammatical_info": "Prepositions that come with the verb and may change the meanings (فعل + صلة الفعل)",
         "frequency": null,
         "category": "verb-with-preposition",
-        "page": 41
+        "page": 41,
+        "printed": {
+          "english": "stroke"
+        }
       },
       {
         "id": 544,
@@ -7394,12 +7403,15 @@
       {
         "id": 561,
         "arabic": "عَفَا",
-        "english": "abound",
-        "urdu": "بہت ہوئے",
+        "english": "abounded; grew in number",
+        "urdu": "بہت ہو گئے؛ تعداد میں بڑھے",
         "grammatical_info": "Prepositions that come with the verb and may change the meanings (فعل + صلة الفعل)",
         "frequency": null,
         "category": "verb-with-preposition",
-        "page": 41
+        "page": 41,
+        "printed": {
+          "english": "abound"
+        }
       },
       {
         "id": 562,

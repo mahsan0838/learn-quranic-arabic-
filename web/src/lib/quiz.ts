@@ -9,6 +9,14 @@ const shuffle = <T>(items: T[]): T[] => {
   return result;
 };
 
+// The separate senses of a gloss: "when?, the time when" -> ["when", "the time when"].
+// Bracketed notes, ? and ! are ignored, so "not" and "not, other than" share "not".
+export const senses = (english: string): string[] =>
+  english
+    .split(/[;,]/)
+    .map((s) => s.replace(/\(.*?\)/g, '').replace(/[?!.]/g, '').trim().toLowerCase())
+    .filter(Boolean);
+
 export type Direction = 'toMeaning' | 'toArabic';
 
 export type QuizQuestion = {
@@ -38,9 +46,13 @@ export const buildQuiz = (
     .slice(0, questionCount)
     .map((word) => {
       // Several entries share an Arabic form or a meaning (e.g. هٰذِهِ is both "this" and
-      // "these"), so any option that is also valid for this word must be kept out.
+      // "these"; رَأَى "to see" and أَبْصَرَ "to see; to watch"), so any option that is also
+      // valid for this word must be kept out.
+      const mine = senses(word.english);
       const validLabels = new Set(
-        pool.filter((w) => w.english === word.english || w.arabic === word.arabic).map(label)
+        pool
+          .filter((w) => w.arabic === word.arabic || senses(w.english).some((s) => mine.includes(s)))
+          .map(label)
       );
       validLabels.add(label(word));
       const candidates = pool.filter((w) => w.id !== word.id && !validLabels.has(label(w)));

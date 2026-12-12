@@ -146,3 +146,20 @@ Second source: the Quranic Arabic Corpus morphology (every word of the Qur'an wi
 - **Verb "differences"** are other words of the same root (a passive participle beside our active one, a past form beside our verbal noun, another verb form), not disagreements. `بَصُرَ` (Form I) is attested (`بَصُرَتْ`), supporting the book.
 - **Phase 4-5 decisions confirmed** by the Qur'an: `حَسْب`, `سَوْء`, `أَبَتِ`, `بِئْسَ`, `قَبْلَ`, `لٰكِنَّ`, `أُولُوا`, and the standard forms chosen over misprints `خَشْيَة`, `كَذِب`, `نَظَر`, `يَسَعُ`, `سَعَة`.
 - **Frequencies:** 37 of 389 counts are outside 0.5x-2x of the corpus lemma count. These are counting-method differences, not errors (all counts match the print, Phase 4): the book counts a verb with its whole word family (`صَلَحَ` 131 vs 2 uses of that exact form), and same-letter noun/verb pairs are merged in the corpus count (`ذَكَر` male / `ذَكَرَ`).
+
+### Phase 7: done (2026-12-12)
+
+**Meanings.** All 570 glosses read against their Arabic, section and note; the four that looked wrong confirmed on the page. Following decision 1, the corrected meaning is shown and the booklet's kept (`printed: english=...` in the note column, shown in the word detail as booklet: "..."):
+
+| Word | Booklet prints | Now shown | Why |
+| --- | --- | --- | --- |
+| `هُمْ` (p. 9) | them | they | the standalone pronoun; "them" is the suffix `...هُمْ` |
+| `...نَا` (p. 9) | us | our; us | in the "Whose?" list beside his, their, my |
+| `ضَرَبَ` (p. 41) | stroke | struck | past tense of strike |
+| `عَفَا` (p. 41) | abound | abounded; grew in number | the page glosses past tense; 7:95 حَتَّىٰ عَفَوا |
+
+The booklet's "ss"/"sb" (someone) and "st" (something) are written out in the app (12 glosses, e.g. "to make someone enter"); the transcription and `urdu.txt` keep the booklet's text. Checked and left as printed: `أَوْلَى` "…; woe" (Qur'anic أَوْلَىٰ لَكَ, 75:34), `أَرْجَعَ` (Form IV; the Qur'an uses Form I رَجَعَ, Phase 6), "[other]", "nothing --- but".
+
+**Quiz.** Options with an identical meaning were already excluded, but 92 pairs of words share part of a meaning (`رَأَى` "to see" / `أَبْصَرَ` "to see; to watch", `لَنْ` "not" / `غَيْر` "not, other than", `إِذْ` "when" / `مَتَى` "when?, the time when"), so a question could offer two right answers. `quiz.ts` now splits each gloss into senses and never offers a wrong option that shares one with the answer. New test: a question for every word in both directions, none offering an option that shares a sense. The question hint already shows the section and note (mg/fg, "for past", "for future").
+
+**Urdu.** Updated where the English changed (4 lines in `urdu.txt`). The Urdu was also read alongside every gloss: it matches the English throughout; native review is still advised (Settings already says so).
