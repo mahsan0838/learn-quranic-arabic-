@@ -2,13 +2,15 @@
 Automatic checks on the transcribed Arabic (Phase 3 of docs/arabic-review-plan.md).
 
     python scripts/check_arabic.py            # ranked report on stdout, flags -> source/flags.json
-    python scripts/check_arabic.py --strict   # exit 1 if any 'error' flag (for CI)
+    python scripts/check_arabic.py --strict   # exit 1 on any error or warning (CI runs this)
 
 It only points at rows worth a closer look; the PDF decides. Each flag has a level:
     error  almost certainly a typing slip (impossible mark combination, stray character)
     warn   breaks the pattern the row's own category says it follows
     info   inconsistent with the rest of the data, or worth a glance
 Flags are keyed by "file.txt:line" so scripts/make_review.py can show them beside the page.
+A warning that the PDF confirms (the book itself breaks the pattern) is accepted by adding the
+verb to CONFIRMED with the page reference, so --strict passes again.
 """
 import argparse
 import json
@@ -322,7 +324,7 @@ def main():
     print(f"verb-table strings checked: {STATS['table-strings']}")
     print(f"strings with shadda typed before its vowel (renders the same, not flagged): {non_nfc}")
     print(f"{counts['error']} rows with errors, {counts['warn']} with warnings, {counts['info']} with notes -> {OUT}")
-    if args.strict and counts["error"]:
+    if args.strict and (counts["error"] or counts["warn"]):
         sys.exit(1)
 
 

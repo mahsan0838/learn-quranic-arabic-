@@ -163,3 +163,11 @@ The booklet's "ss"/"sb" (someone) and "st" (something) are written out in the ap
 **Quiz.** Options with an identical meaning were already excluded, but 92 pairs of words share part of a meaning (`رَأَى` "to see" / `أَبْصَرَ` "to see; to watch", `لَنْ` "not" / `غَيْر` "not, other than", `إِذْ` "when" / `مَتَى` "when?, the time when"), so a question could offer two right answers. `quiz.ts` now splits each gloss into senses and never offers a wrong option that shares one with the answer. New test: a question for every word in both directions, none offering an option that shares a sense. The question hint already shows the section and note (mg/fg, "for past", "for future").
 
 **Urdu.** Updated where the English changed (4 lines in `urdu.txt`). The Urdu was also read alongside every gloss: it matches the English throughout; native review is still advised (Settings already says so).
+
+### Phase 8: done (2026-12-12), deploy pending approval
+
+- CI's data job now runs `test_check_arabic.py` (the checker still catches its planted slips) and `check_arabic.py --strict`, which now fails on warnings as well as errors; a pattern break the PDF confirms is accepted through `CONFIRMED`.
+- `web/tests/fonts.test.js` guards the Phase 1 bug: the app must import per-weight Amiri CSS, every face must have a unicode-range, and brackets, `+` and `.` must come from a non-Arabic subset. Checked that it fails on the old `arabic-400.css` import.
+- Already in CI from earlier phases: vocab.json rebuilt from `data/` must match, conjugation copies must match, and the tests for stable ids, split brackets, the feminine verb table, and quiz options.
+- Proofreading log in `docs/data-pipeline.md`, vocab metadata and `plan.md` updated.
+- Not in CI: `compare_corpus.py` (the corpus file isn't committed); run it locally after editing Arabic.

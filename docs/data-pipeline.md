@@ -57,9 +57,15 @@ All pages 8-41 were re-read against 190-dpi renders of the PDF. Corrections made
 
 Second full pass (2026-12-11, pp. 8-41, every row against 330-dpi crops): no wrong letters, frequencies or meanings; 73 entries corrected (wrong vowel in `حَسْب`, final fatha in `بِئْسَ`/`قَبْلَ`, missing `fg` on `آخَر`, voweled helping alif on imperatives and Forms VII-X, and a few printed spellings). Details, the rule used, and the book's own typos are in `docs/arabic-review-plan.md` (Phase 4).
 
+Later in the same review (details per phase in `docs/arabic-review-plan.md`): the booklet's 9 verb-form misprints now show the standard form with the printed one kept (`printed:`; this supersedes "`وَسِعَ يَوْسَعُ اِيْسَعْ` as printed" above); verb tables pp. 42-45 checked, 2 feminine-table misprints corrected (Phase 5); every word compared with the Quranic Arabic Corpus, which caught `نَهَر` (river) and `بَلَى` (Phase 6); 4 English glosses corrected, abbreviations written out, quiz distractors no longer share a sense with the answer (Phase 7).
+
+## Regression checks
+
+CI (`.github/workflows/ci.yml`) fails if: `vocab.json` is out of date with `data/`; the two `conjugation.json` copies differ; `check_arabic.py --strict` finds any error or warning (a warning the PDF confirms goes into its `CONFIRMED` list); the checker stops catching its planted slips; or the web tests fail (ids stable, brackets split off, feminine table not a copy of the masculine, no quiz option sharing a sense with the answer, and `tests/fonts.test.js`: the Amiri CSS keeps brackets out of the Arabic font subset).
+
 ## Known gaps / to verify
 
-- The Arabic and its diacritics were typed from images by a model, not copy-pasted, and both proofreading passes were also done by a model. A human, Arabic-literate check of the rows listed in `docs/arabic-review-plan.md` is still advised.
+- The Arabic and its diacritics were typed from images by a model, not copy-pasted, and both proofreading passes were also done by a model (the Qur'an corpus comparison is an independent check of the Arabic, but not of the booklet's own choices). A human, Arabic-literate check of the rows listed in `docs/arabic-review-plan.md` is still advised.
 - Verbs in the PDF are listed under their root, so some words (e.g. `جَاءَ`) appear more than once with different meanings; this is faithful to the PDF.
 
 ## Verb tables

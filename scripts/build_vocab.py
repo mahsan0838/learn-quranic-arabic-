@@ -196,7 +196,8 @@ def main():
             "total_words": len(entries),
             "coverage_percentage": 82.6,
             "modules": len(MODULES),
-            "note": "Transcribed by hand from the PDF; Arabic diacritics still need a human proofread. "
+            "note": "Transcribed by hand from the PDF; proofread twice against the page and compared with the "
+                    "Quranic Arabic Corpus (docs/arabic-review-plan.md); a human Arabic-literate check is still advised. "
                     "english, frequency, forms and Arabic come from the PDF; urdu is a supplementary "
                     "gloss added afterwards (data/supplement/urdu.txt) and is not from the PDF.",
         }

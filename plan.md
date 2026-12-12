@@ -10,7 +10,8 @@
 - Done: daily reminders (local notifications, skipped on days the goal is met).
 - Done: ESLint (clean), TypeScript for the pure logic modules (`npm run typecheck`), CI (`.github/workflows/ci.yml`).
 - Out of scope by decision: recorded word audio (the Learn screen keeps its existing device text-to-speech button as is).
-- Still open: human proofread of the Arabic, native review of the Urdu, EAS release build (needs an Android package id).
+- Done (2026-12): Arabic review in 8 phases (`docs/arabic-review-plan.md`): display fix, page-by-page proofread, Qur'an corpus comparison, misprints shown in standard form, meanings and quiz fixes, CI checks.
+- Still open: a human Arabic-literate look at the rows listed in `docs/arabic-review-plan.md`, native review of the Urdu, EAS release build (needs an Android package id).
 
 ---
 
