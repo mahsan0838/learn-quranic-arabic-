@@ -135,3 +135,14 @@ The known English misprint ("You do/will do." for هُمَا, both genders) stay
 **Checks extended:** `check_arabic.py` now walks every Arabic string in the tables (it missed the passive, participle and verbal-noun blocks before): 97 strings, 0 errors. New tests in `web/tests/conjugation.test.js`: the app copy equals `data/pdf/conjugation.json`; feminine participles aren't the masculine ones (fails on the old data); no past form is shared by two pronouns in one table.
 
 Not verified on screen: the feminine table view (headless Edge freezes the table's switch animation). Same rendering pattern as the word-detail "booklet:" line, which was checked.
+
+### Phase 6: done (2026-12-12)
+
+Second source: the Quranic Arabic Corpus morphology (every word of the Qur'an with its voweled lemma and root), kept locally in `source/corpus/` (git-ignored). `scripts/compare_corpus.py` compares all 1,496 Arabic words in the app with it (verb forms only against words of the verb's own root), ignoring spelling style, including the corpus's Uthmani spelling. Report: `source/corpus-report.txt`.
+
+**Result:** 1,141 exact, 80 vowels differ, 275 not attested. Every difference was reviewed:
+- **Two corrections**: `نَهْر` → `نَهَر` (river, p. 17): the PDF prints `نَهَر`, as the Qur'an does (54:54); Phase 4 had misread it. `بَلٰى` → `بَلَى` (p. 8): the PDF prints `بَلَى`; ours put the superscript alif on the ل.
+- **No letter errors:** every headword and plural that is "not attested" is explained by the corpus splitting particles (`بِمَا`, `لَقَدْ`, `الْآخِرَة`, `يَوْمَئِذٍ`) or by Uthmani spelling (`هَٰذَا`, `إِسْرَٰٓءِيل`). All 206 verbs' roots exist in the Qur'an with the same verb form, except Form IV `أَرْجَعَ` (p. 34): the Qur'an uses Form I `رَجَعَ` for "to send back"; the book's choice, left as printed (Phase 7 note).
+- **Verb "differences"** are other words of the same root (a passive participle beside our active one, a past form beside our verbal noun, another verb form), not disagreements. `بَصُرَ` (Form I) is attested (`بَصُرَتْ`), supporting the book.
+- **Phase 4-5 decisions confirmed** by the Qur'an: `حَسْب`, `سَوْء`, `أَبَتِ`, `بِئْسَ`, `قَبْلَ`, `لٰكِنَّ`, `أُولُوا`, and the standard forms chosen over misprints `خَشْيَة`, `كَذِب`, `نَظَر`, `يَسَعُ`, `سَعَة`.
+- **Frequencies:** 37 of 389 counts are outside 0.5x-2x of the corpus lemma count. These are counting-method differences, not errors (all counts match the print, Phase 4): the book counts a verb with its whole word family (`صَلَحَ` 131 vs 2 uses of that exact form), and same-letter noun/verb pairs are merged in the corpus count (`ذَكَر` male / `ذَكَرَ`).

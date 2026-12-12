@@ -207,7 +207,7 @@
       },
       {
         "id": 20,
-        "arabic": "بَلٰى",
+        "arabic": "بَلَى",
         "english": "yes, indeed",
         "urdu": "کیوں نہیں، ہاں بالکل",
         "grammatical_info": "No, No!!!",
@@ -2364,7 +2364,7 @@
       },
       {
         "id": 225,
-        "arabic": "نَهْر",
+        "arabic": "نَهَر",
         "english": "river",
         "urdu": "نہر",
         "grammatical_info": "Last day",

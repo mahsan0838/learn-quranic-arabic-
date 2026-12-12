@@ -22,6 +22,10 @@ The PDF prints a second form in brackets after many words: `أُنْثَى (إِ
 
 `python scripts/make_review.py` renders the PDF pages to `source/pages/` (300 dpi) and writes `source/review.html`: each PDF page next to the rows transcribed from it, with `file.txt:line` for every row. Local only (git-ignored, like the PDF). Needs PyMuPDF and `web/node_modules`.
 
+## Qur'an corpus comparison
+
+`python scripts/compare_corpus.py` compares every Arabic word with the Quranic Arabic Corpus morphology (needs `source/corpus/quran-morphology.txt`, not committed; the script's docstring says where to get it) and writes `source/corpus-report.txt`: words whose letters occur in the Qur'an only with other vowels, words not attested, and book-vs-corpus frequency outliers. The PDF stays the source; a difference is a reason to look at the page again.
+
 ## Automatic Arabic checks
 
 `python scripts/check_arabic.py` flags rows that look like typing slips or break their verb group's pattern (ranked error / warn / info) and writes `source/flags.json`; re-run `make_review.py` afterwards to see the flags on the review page. `python -m unittest scripts/test_check_arabic.py` confirms the checks still catch planted slips. A flag is a pointer, not a verdict: the PDF decides.

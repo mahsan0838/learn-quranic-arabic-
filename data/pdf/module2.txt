@@ -85,7 +85,7 @@
 لِقَاء | meeting | | 24 | last-day
 مُسَمًّى | fixed | | 21 | last-day
 نَار | fire | | 145 | last-day
-نَهْر (أَنْهَار) | river | pl | 54 | last-day
+نَهَر (أَنْهَار) | river | pl | 54 | last-day
 وَيْل | woe unto ... | | 40 | last-day
 يَوْم (أَيَّام) | day | pl | 393 | last-day
 يَوْمَئِذٍ | that day | | 70 | last-day

@@ -22,7 +22,7 @@
 لَمْ | not | for past | | negation
 مَا | not | | | negation
 لَيْسَ (لَيْسَتْ) | not | fg | | negation
-بَلٰى | yes, indeed | | | negation
+بَلَى | yes, indeed | | | negation
 غَيْر | not, other than | | | negation
 دُونَ | besides; less than | | | negation
 إِلَّا | except; unless; if not | | | negation
